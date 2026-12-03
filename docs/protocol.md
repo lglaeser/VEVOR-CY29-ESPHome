@@ -480,28 +480,70 @@ Historical command failures do not permanently prevent subsequent operation. Con
 
 Observed status changes provide evidence consistent with command execution, but do not conclusively establish causation.
 
-## 10. Fault and Error Codes
+## ## 10. Fault Status Encoding
 
-The CY-29 controller provides the following documented error indications for the tested heater.
+### 10.1 Confirmed fault detection
 
-| Error | Description |
-| --- | --- |
-| E-02 | Power voltage or current fault |
-| E-03 | Ignition / glow plug malfunction |
-| E-04 | Fuel pump malfunction |
-| E-05 | Over-temperature |
-| E-06 | Fan motor malfunction |
-| E-08 | Secondary ignition failure |
-| E-09 | Temperature sensor fault |
-| E-10 | Primary ignition failure |
+On December 3, 2026, a controlled fuel pump disconnection test established the first confirmed fault-status mapping.
 
-The corresponding raw hexadecimal status words have not yet been established.
+Test procedure:
 
-Identification of these fault words is an active research objective.
+1. Place the heater in standby and allow it to cool completely.
+2. Disconnect heater power.
+3. Disconnect the fuel pump electrical connector.
+4. Restore heater power.
 
-Early fault detection is particularly important in unattended heating applications, where notification of a heater malfunction should occur before the protected environment reaches a critical temperature.
+The CY-29 controller immediately announced an oil pump disconnection, displayed E-04 and inhibited manual heater startup.
 
-No unverified fault-word mappings are currently presented as established protocol behavior.
+Diesel1 continuously received raw heater status `0x3003` at approximately one-second intervals.
+
+No ignition attempt was required to detect the fault.
+
+### 10.2 Proposed fault encoding
+
+The observed status suggests the following encoding:
+
+- Most significant hexadecimal digit `3`: fault status.
+- Least significant hexadecimal digit: zero-based error number.
+
+This numbering convention is consistent with the previously observed heating-level encoding.
+
+```cpp
+bool fault = (raw_status & 0xF000) == 0x3000;
+uint8_t error_number = (raw_status & 0x000F) + 1;
+```
+
+This decoding remains provisional until additional distinct fault codes are captured.
+
+### 10.3 Fault mapping
+
+| Controller error | Raw status | Description | Validation |
+|---|---|---|---|
+| E-02 | 0x3001 | Power voltage/current fault | Predicted |
+| E-03 | 0x3002 | Glow plug malfunction | Predicted |
+| E-04 | 0x3003 | Fuel pump malfunction | Confirmed |
+| E-05 | 0x3004 | Over-temperature | Predicted |
+| E-06 | 0x3005 | Fan motor malfunction | Predicted |
+| E-08 | 0x3007 | Secondary ignition failure | Predicted |
+| E-09 | 0x3008 | Temperature sensor fault | Predicted |
+| E-10 | 0x3009 | Primary ignition failure | Predicted |
+
+The error descriptions originate from the CY-29 controller documentation. Predicted raw status values have not been experimentally verified.
+
+### 10.4 Operational significance
+
+The continuous transmission of fault status makes near-real-time fault monitoring possible, including faults detected while the heater is in standby.
+
+Potential applications include:
+
+- Home Assistant dashboard fault indication.
+- Mobile phone notifications.
+- Audible fault announcements.
+- Early warning of greenhouse heating system failures.
+
+Fault monitoring should remain observational and must not bypass native heater protections, automatically clear heater faults or initiate blind restart attempts.
+
+No production firmware changes were required to capture the confirmed fault status. Automated fault notification remains a planned enhancement.
 
 ## 11. Remaining Research
 
