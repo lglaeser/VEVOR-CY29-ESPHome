@@ -1,0 +1,16 @@
+Reference,Value,Logical connections,Supplier,Manufacturer,Verification status
+J1,Heater communication (logical),5V=HEATER_5V; GND=GND; DATA=HEATER_DATA,,,Logical labels only; physical connector orientation/pinout pending
+U1,"Teyleten Robot ESP32-WROOM-32, 38-pin",5V=HEATER_5V; GND=GND; 3V3=V3V3; GPIO16=GPIO16_RX; GPIO17=GPIO17_TX; GPIO18=ONEWIRE_DATA,,,"Owner-confirmed board; symbol uses logical signal IDs, not physical header positions"
+C1,10 uF,1=HEATER_5V; 2=GND,,,Owner confirmed installed across incoming 5V and GND
+C2,100 nF,1=HEATER_5V; 2=GND,,,Owner confirmed installed across incoming 5V and GND
+Q2,2N7000 / TO-92,1=GND; 2=HEATER_DATA; 3=RX_DRAIN,Allecin,Not established,Owner-confirmed Allecin-supplied through-hole 2N7000; Microchip DS20005695A is the pinout reference only; installed manufacturer not established
+R1,1 kOhm,1=V3V3; 2=RX_DRAIN,,,Owner-confirmed RX pull-up
+R2,100 Ohm,1=RX_DRAIN; 2=GPIO16_RX,,,Owner-confirmed RX series resistor
+R5,10 kOhm,1=HEATER_5V; 2=HEATER_DATA,,,Owner-confirmed heater DATA pull-up to 5 V
+Q1,2N7000 / TO-92,1=GND; 2=TX_GATE; 3=TX_DRAIN,Allecin,Not established,Owner-confirmed Allecin-supplied through-hole 2N7000; Microchip DS20005695A is the pinout reference only; installed manufacturer not established
+R3,1 kOhm,1=HEATER_DATA; 2=TX_DRAIN,,,Owner-confirmed DATA-to-TX-drain series resistor
+R4,100 Ohm,1=GPIO17_TX; 2=TX_GATE,,,Owner-confirmed TX gate series resistor
+R6,49 kOhm,1=TX_GATE; 2=GND,,,Owner-confirmed later TX gate-to-ground addition; reference newly assigned
+J2,3-conductor temperature cable,VDD=V3V3; DATA=ONEWIRE_DATA; GND=GND,,,"Owner confirmed red=3.3V, yellow=GPIO18 DATA (centre), black=GND; physical connector numbering unverified"
+U2,DS18B20,VDD=V3V3; DQ=ONEWIRE_DATA; GND=GND,,,"Owner confirmed VDD=3.3V, DQ=GPIO18, GND=common ground"
+R7,4.7 kOhm,1=V3V3; 2=ONEWIRE_DATA,,,Owner confirmed 4.7 kOhm between GPIO18 DATA and 3.3V; documentation designator

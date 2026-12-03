@@ -1,0 +1,11 @@
+{
+  "Diesel1-v1.1-as-built.kicad_sch": "7de2961b283a75962854485aaa309fa92d94529b4eff5b4d3787df5c66d96109",
+  "Diesel1-v1.1-as-built.pdf": "8efd1d26bc82c995356a639464c762e7beb256fd5a6f800e9039823ad991fa8a",
+  "Diesel1-v1.1-as-built.svg": "f7bd915b89f6c556d7815f038c97ee7db7d67c044dd8aa4f0c8c959d17055be7",
+  "VERIFICATION.md": "654a4a0137b426ee3313ee7286d3f3f9666c67d8e1cb8697f253e01273e2b543",
+  "circuit-definition.json": "5e1250a906034e276bd6cdd91b9510534327a17acaedf4cbecc68a9f6ba57101",
+  "component-inventory.csv": "11ef482d4c06345cae12c9c35e23a3354ea2837cdb647a651343a2d0829db6fd",
+  "connectivity-check.json": "7f908c94ade26c96e7e97310f05fb959a882ec0d34c79108077bd6e7c315aaab",
+  "docs/hardware.md": "60c6cd4d727c784acde874d1012b8848f28c0dd3f06bfad1f0f69c6220cf9656",
+  "generate.py": "913e0a87e500d9225df2cd70e3b83d3cd2c21d814693c99c2f7083f5bb0d2433"
+}

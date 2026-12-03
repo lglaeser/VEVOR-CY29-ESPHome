@@ -1,0 +1,225 @@
+{
+  "status": "PASS",
+  "component_count": 15,
+  "pin_connection_count": 39,
+  "serialized_kicad_connectivity_checked": true,
+  "gate_source_drain_mapping_checked": true,
+  "sensor_vdd_connected_to_3v3": true,
+  "supply_rails_separate": true,
+  "component_values_checked": {
+    "R1": "1 kOhm",
+    "R2": "100 Ohm",
+    "R3": "1 kOhm",
+    "R4": "100 Ohm",
+    "R5": "10 kOhm",
+    "R6": "49 kOhm",
+    "R7": "4.7 kOhm",
+    "C1": "10 uF",
+    "C2": "100 nF",
+    "Q1": "2N7000 / TO-92",
+    "Q2": "2N7000 / TO-92"
+  },
+  "sensor_wire_colors_checked": true,
+  "named_net_short_check": "PASS",
+  "native_kicad_validation": false,
+  "erc_performed": false,
+  "limitation": "Independent S-expression/geometry/net-label checker, NOT KiCad parser or ERC.",
+  "connections": [
+    {
+      "reference": "C1",
+      "pin": "1",
+      "net": "HEATER_5V"
+    },
+    {
+      "reference": "C1",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "reference": "C2",
+      "pin": "1",
+      "net": "HEATER_5V"
+    },
+    {
+      "reference": "C2",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "reference": "J1",
+      "pin": "5V",
+      "net": "HEATER_5V"
+    },
+    {
+      "reference": "J1",
+      "pin": "DATA",
+      "net": "HEATER_DATA"
+    },
+    {
+      "reference": "J1",
+      "pin": "GND",
+      "net": "GND"
+    },
+    {
+      "reference": "J2",
+      "pin": "DATA",
+      "net": "ONEWIRE_DATA"
+    },
+    {
+      "reference": "J2",
+      "pin": "GND",
+      "net": "GND"
+    },
+    {
+      "reference": "J2",
+      "pin": "VDD",
+      "net": "V3V3"
+    },
+    {
+      "reference": "Q1",
+      "pin": "1",
+      "net": "GND"
+    },
+    {
+      "reference": "Q1",
+      "pin": "2",
+      "net": "TX_GATE"
+    },
+    {
+      "reference": "Q1",
+      "pin": "3",
+      "net": "TX_DRAIN"
+    },
+    {
+      "reference": "Q2",
+      "pin": "1",
+      "net": "GND"
+    },
+    {
+      "reference": "Q2",
+      "pin": "2",
+      "net": "HEATER_DATA"
+    },
+    {
+      "reference": "Q2",
+      "pin": "3",
+      "net": "RX_DRAIN"
+    },
+    {
+      "reference": "R1",
+      "pin": "1",
+      "net": "V3V3"
+    },
+    {
+      "reference": "R1",
+      "pin": "2",
+      "net": "RX_DRAIN"
+    },
+    {
+      "reference": "R2",
+      "pin": "1",
+      "net": "RX_DRAIN"
+    },
+    {
+      "reference": "R2",
+      "pin": "2",
+      "net": "GPIO16_RX"
+    },
+    {
+      "reference": "R3",
+      "pin": "1",
+      "net": "HEATER_DATA"
+    },
+    {
+      "reference": "R3",
+      "pin": "2",
+      "net": "TX_DRAIN"
+    },
+    {
+      "reference": "R4",
+      "pin": "1",
+      "net": "GPIO17_TX"
+    },
+    {
+      "reference": "R4",
+      "pin": "2",
+      "net": "TX_GATE"
+    },
+    {
+      "reference": "R5",
+      "pin": "1",
+      "net": "HEATER_5V"
+    },
+    {
+      "reference": "R5",
+      "pin": "2",
+      "net": "HEATER_DATA"
+    },
+    {
+      "reference": "R6",
+      "pin": "1",
+      "net": "TX_GATE"
+    },
+    {
+      "reference": "R6",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "reference": "R7",
+      "pin": "1",
+      "net": "V3V3"
+    },
+    {
+      "reference": "R7",
+      "pin": "2",
+      "net": "ONEWIRE_DATA"
+    },
+    {
+      "reference": "U1",
+      "pin": "3V3",
+      "net": "V3V3"
+    },
+    {
+      "reference": "U1",
+      "pin": "5V",
+      "net": "HEATER_5V"
+    },
+    {
+      "reference": "U1",
+      "pin": "GND",
+      "net": "GND"
+    },
+    {
+      "reference": "U1",
+      "pin": "GPIO16",
+      "net": "GPIO16_RX"
+    },
+    {
+      "reference": "U1",
+      "pin": "GPIO17",
+      "net": "GPIO17_TX"
+    },
+    {
+      "reference": "U1",
+      "pin": "GPIO18",
+      "net": "ONEWIRE_DATA"
+    },
+    {
+      "reference": "U2",
+      "pin": "DQ",
+      "net": "ONEWIRE_DATA"
+    },
+    {
+      "reference": "U2",
+      "pin": "GND",
+      "net": "GND"
+    },
+    {
+      "reference": "U2",
+      "pin": "VDD",
+      "net": "V3V3"
+    }
+  ],
+  "model_sha256": "d127e55f53fea11a2676dd45201efb3de1eec12d38d76e35eb23190b2ed018b4"
+}
