@@ -184,3 +184,15 @@ This is an independent experimental project and is not affiliated with, endorsed
 Modifying or interfacing with combustion heating equipment involves electrical, fire and carbon monoxide hazards. Users are responsible for ensuring safe installation, adequate ventilation, proper exhaust routing and compliance with applicable manufacturer instructions and safety requirements.
 
 The project should not be considered a substitute for the heater's native safety mechanisms or independent backup protection.
+
+## ## License and Attribution
+
+Original Diesel1 project material is released under the [MIT License](LICENSE).
+
+Diesel1 utilizes ESPHome, ESP-IDF and other upstream software components. These dependencies retain their respective licenses and copyright notices.
+
+The initial release provides source code and configuration files rather than compiled firmware binaries.
+
+The dashboard SVG graphics were created specifically for Diesel1 using a photograph of the project owner's physical CY-29 controller as a visual reference. Any underlying manufacturer-owned artwork and trademarks remain the property of their respective rights holders and are not licensed under the project's MIT License.
+
+Diesel1 is an independent reverse-engineering and integration project. It is not affiliated with, sponsored by or endorsed by VEVOR.
