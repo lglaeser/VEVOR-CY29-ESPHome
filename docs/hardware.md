@@ -1,57 +1,33 @@
 # Diesel1 v1.1 as-built hardware
 
-**As-Built — Owner Confirmed Circuit; Pending Native KiCad Validation.**
+**As-Built — Owner Confirmed Circuit; Sponsor Native ERC Passed 2026-12-04.**
 
-This documents the owner-confirmed operating protoboard circuit. An independent
-schematic review found no discrepancies against the specified circuit. This is not native KiCad validation or electrical testing.
+## Development board and power
 
-## Development board and power supply
+U1 is the Teyleten Robot ESP32-WROOM-32 **38-pin** development board.
+Heater-connector 5V feeds its 5V input; the onboard regulator supplies 3.3V.
+There is no external regulator. All grounds are common. Owner-confirmed C1
+(10 µF) and C2 (100 nF) are installed across incoming 5V and GND.
 
-U1 is a **Teyleten Robot ESP32-WROOM-32, 38-pin development board**.
-Incoming heater-connector 5V feeds the board's **5V input**. Its onboard regulator
-provides the 3.3V rail; there is **no external regulator**.
-The heater, board and sensor share ground.
+## RX and TX circuitry and polarity
 
-Owner-confirmed C1 (10 µF) and C2 (100 nF) are installed across incoming 5V and
-GND. Their package type, voltage ratings and polarity, where applicable, are
-not independently documented here.
+Q2 RX: 2N7000 gate to heater DATA, source to GND, R1 1 kOhm from 3.3V
+to drain, R2 100 Ohm from drain to GPIO16. DATA high drives GPIO16 low;
+DATA low lets the drain pull-up drive GPIO16 high.
 
-## RX interface and polarity
+Q1 TX: 2N7000 source to GND, R3 1 kOhm from drain to heater DATA,
+R4 100 Ohm from GPIO17 to gate, R6 49 kOhm from gate to GND on Q1's
+side of R4. R5 10 kOhm pulls DATA to incoming 5V.
+GPIO17 high pulls DATA down through R3; GPIO17 low releases DATA.
+Software “idle low” refers to GPIO17, not the heater DATA voltage.
 
-Q2 is a through-hole 2N7000: gate to heater DATA, source to GND,
-drain pulled up to 3.3V by R1 (1 kΩ). R2 (100 Ω) connects the drain to GPIO16.
+Q1/Q2 are **Allecin-supplied** through-hole 2N7000s; the installed manufacturer
+is not established. **Microchip is the reference datasheet manufacturer only.**
+[DS20005695A](https://ww1.microchip.com/downloads/en/devicedoc/2n7000-n-channel-enhancement-mode-vertical-dmos-fet-data-sheet-20005695a.pdf), Table 3-1 page 6, assigns
+1=Source, 2=Gate, 3=Drain; orientation views appear on pages 1 and 9.
+The original 2N7002 numbering/footprint is not reused.
 
-The RX interface **inverts** the heater DATA signal: DATA high turns Q2 on
-and pulls GPIO16 low; DATA low turns Q2 off and R1 pulls GPIO16 high.
-This describes circuit polarity, not measured switching thresholds.
-
-## TX interface and polarity
-
-Q1 is a through-hole 2N7000: source to GND; drain connected to heater DATA
-through R3 (1 kΩ). GPIO17 drives its gate through R4 (100 Ω).
-R6 (49 kΩ) connects the gate, on the transistor side of R4, to GND.
-R5 (10 kΩ) pulls heater DATA up to incoming 5V.
-
-GPIO17 high turns Q1 on and pulls DATA down through R3.
-GPIO17 low turns Q1 off and **releases DATA**, allowing its pull-up to act.
-Thus software “idle low” describes GPIO17, **not** a low heater DATA voltage.
-Heater DATA is not connected directly to an ESP32 GPIO.
-
-### Transistor supplier versus datasheet manufacturer
-
-Q1/Q2 are **Allecin-supplied through-hole 2N7000s**. Allecin is identified as
-supplier; the installed semiconductor manufacturer has not been established.
-**Microchip Technology Inc. is the reference datasheet manufacturer only**,
-not an asserted manufacturer of the fitted parts.
-
-The [Microchip 2N7000 datasheet DS20005695A](https://ww1.microchip.com/downloads/en/devicedoc/2n7000-n-channel-enhancement-mode-vertical-dmos-fet-data-sheet-20005695a.pdf),
-Table 3-1 (page 6), specifies **pin 1=Source, 2=Gate, 3=Drain**.
-Package orientation views are on pages 1 and 9. These physical numbers are used
-for the transistor symbols; the original 2N7002 numbering/footprint is not reused.
-Physical lead orientation on the fitted devices has not been independently
-verified against a fitted-part manufacturer datasheet.
-
-## Component inventory
+## Physical component inventory
 
 | Reference | Value / part | Function / connection |
 | --- | --- | --- |
@@ -69,65 +45,104 @@ verified against a fitted-part manufacturer datasheet.
 | C2 | 100 nF — installed | Incoming 5 V to GND |
 | J2 / U2 | 3-wire cable / DS18B20 | Red 3.3V / Yellow DATA / Black GND |
 
-The [machine-readable inventory](../hardware/component-inventory.csv) lists individual
-components and pin-to-net assignments. Reference designators are documentation
-identifiers, not a claim that the protoboard carries matching silkscreen.
+The [CSV inventory](../hardware/component-inventory.csv) is byte-identical to the original
+owner-confirmed inventory. **PWR_FLAG is not a physical component.** It declares
+GND as externally supplied for schematic ERC only. No physical pin type changed.
 
 ## DS18B20 wiring
 
-| Wire | Connection |
-| --- | --- |
-| Red | 3.3V / VDD |
-| Yellow | DATA / DQ, GPIO18; centre cable conductor |
-| Black | Common GND |
+- Red: 3.3V / VDD.
+- Yellow: DATA / DQ, GPIO18, centre cable conductor.
+- Black: common GND.
+- R7: 4.7 kOhm between GPIO18 DATA and 3.3V.
 
-R7 is **4.7 kΩ between GPIO18 DATA and 3.3V**. The sensor is powered from
-3.3V, not the incoming 5V supply.
-Connector labels are logical signals. Physical connector pin numbers and mating
-orientation have not been verified and must not be inferred from drawing order.
+Connector labels and board signal identifiers are logical, not verified physical
+header/connector numbering. Outer-conductor colors are owner confirmed; mating
+orientation and actual connector pin numbering remain unverified.
 
-## Recorded voltage measurements
+## Measurements and construction
 
-| Location / condition | Owner-recorded multimeter observation |
-| --- | --- |
-| Incoming heater supply | 5.04–5.08 V |
-| Regulated board rail | 3.33 V |
-| Heater DATA during communication | 2.3–4.8 V |
+Recorded owner multimeter observations: heater supply **5.04–5.08 V**, regulated
+rail **3.33 V**, DATA while communicating **2.3–4.8 V**. These are not logic
+thresholds, waveform captures or new measurements from this revision.
 
-These are multimeter observations, **not digital logic thresholds**, waveform
-captures or measured high/low logic levels. No new measurements were made for
-this documentation revision.
+The operational board is hand-built on protoboard. The five fabricated boards
+were not used because of transistor-pad shorts; development history is separate.
+This package is not a PCB layout or manufacturing certification.
 
-## Construction
+## Portable schematic files
 
-The operating unit was hand-built on **protoboard**. The five fabricated PCBs
-were never used because of transistor-pad shorts; PCB development history will
-be documented separately. This package does not provide a PCB layout or certify
-the failed boards for use.
+- [KiCad project](../hardware/Diesel1-v1.1-as-built.kicad_pro)
+- [Editable schematic](../hardware/Diesel1-v1.1-as-built.kicad_sch)
+- [Project-local symbols](../hardware/Diesel1.kicad_sym)
+- [Project library table](../hardware/sym-lib-table)
+- [SVG](../hardware/Diesel1-v1.1-as-built.svg) and [PDF](../hardware/Diesel1-v1.1-as-built.pdf)
+- [Common definition](../hardware/circuit-definition.json) and [generator](../hardware/generate.py)
+- [Static results](../hardware/connectivity-check.json) and [verification](../hardware/VERIFICATION.md)
 
-## Schematic references and validation
+## Opening the portable KiCad project
 
-- [Editable KiCad schematic](../hardware/Diesel1-v1.1-as-built.kicad_sch)
-- [SVG review drawing](../hardware/Diesel1-v1.1-as-built.svg)
-- [PDF review drawing](../hardware/Diesel1-v1.1-as-built.pdf)
-- [Common circuit definition](../hardware/circuit-definition.json)
-- [Generator](../hardware/generate.py)
-- [Logical connectivity and component-value results](../hardware/connectivity-check.json)
-- [Verification notes](../hardware/VERIFICATION.md)
+1. Extract the **entire package** into a writable directory. Do not open a file
+   inside the ZIP viewer or copy only the schematic.
+2. Keep `Diesel1-v1.1-as-built.kicad_pro`, `Diesel1-v1.1-as-built.kicad_sch`, `sym-lib-table` and
+   `Diesel1.kicad_sym` together in the same directory.
+3. In KiCad's Project Manager, open `Diesel1-v1.1-as-built.kicad_pro`; then open its schematic.
+   This establishes the project root before symbol-library resolution.
+4. The project-local library table maps `Diesel1` to
+   `${KIPRJMOD}/Diesel1.kicad_sym`. `${KIPRJMOD}` is KiCad's project directory,
+   not an environment variable you need to configure manually. No global symbol
+   library additions or original staging paths are required.
+5. Run native ERC with the standard **50-mil / 1.27 mm connection grid**.
+   Sponsor already reported native Windows KiCad ERC on 2026-12-04:
+   **0 errors and 0 warnings**, without exclusions or rule changes. Any future
+   electrical edits require renewed validation; keep the report with release records.
 
-The KiCad schematic and SVG are generated from the same common circuit
-definition. Chromium prints the PDF directly from that SVG; the PDF is not
-redrawn separately. The custom checker reconstructs all 39 pin connections from
-the serialized KiCad symbols, wires and net labels and checks the specified
-component values, transistor G/S/D mapping, separate supply rails and the
-confirmed 3.3V sensor supply. This is **not KiCad ERC**.
+The `.kicad_pro` file contains only minimal project metadata. It anchors the
+project directory and leaves ERC rules/severities at KiCad defaults.
+Schematic/library serialization retains the previously native-opened legacy
+format rather than claiming an untested format migration. KiCad may offer to
+upgrade the file format when you save; that prompt is separate from ERC.
+Work on a copy of this accepted package, not the preserved baseline directories.
 
-**Native KiCad validation and ERC have not been performed.** KiCad tooling was
-unavailable. SVG/PDF are non-native visual-review artifacts. Before treating
-these as native-validated release artifacts, open/save in KiCad, verify embedded
-symbols and connectivity, run and review ERC, and generate native exports.
-U1 shows used signals only, not all 38 header pins. Connector/header physical
-numbering remains unverified. No footprints or manufacturing-ready PCB are
-included. Component ratings and fitted transistor package orientation have not
-been independently verified. No production hardware, firmware, configuration or
-automation changes were made.
+
+## Paper size and reduced-print legibility
+
+The master SVG/PDF and KiCad sheet are **A2 landscape, 594 × 420 mm**.
+The original layout was uniformly enlarged by 1.27, not independently snapped
+or electrically rearranged. All original electrical coordinates were integral
+millimetres; multiplying by 1.27 maps each exactly to a 50-mil grid index.
+
+At whole-sheet fit:
+
+| Paper, landscape | Best-case linear scale from A2 | Smallest SVG pin text | Typical note text |
+| --- | --- | --- | --- |
+| A2 | 100% | 5.76 pt | 7.56 pt |
+| A4 | 50% | 2.88 pt | 3.78 pt |
+| US Letter | 47.04% | 2.71 pt | 3.56 pt |
+
+These are geometric estimates with zero margins; ordinary printer margins make
+text smaller. A4/Letter full-sheet prints are **overview-only, not recommended
+for wiring or pin verification**. Use PDF zoom, A2 printing, cropped section
+printing or tiled/poster printing at 100% for connection review. This is a
+calculated legibility assessment, not a visual or physical print inspection:
+Chromium rendering timed out and no independent PDF viewer is available here.
+No native KiCad export was produced. PM subsequently independently verified the
+candidate PDF rendering. No new visual rendering inspection is claimed by OC
+for these status-only regenerated exports. Pin numbers/nets require zoom at reduced
+size. The PDF uses standard Helvetica fonts and SVG uses system sans-serif;
+minor glyph-width differences may occur, but geometry and text are shared.
+
+
+## Validation limits
+
+The original owner-confirmed circuit was independently reviewed with no circuit
+discrepancies reported. Sponsor native ERC on 2026-12-04 then identified one
+undriven-GND error, 15 missing-library warnings and 50 off-grid warnings.
+The corrected package addressed those classes without an electrical redesign.
+**Sponsor successfully performed native Windows KiCad ERC on 2026-12-04:
+0 errors, 0 warnings.** This is the sponsor result reported by PM, not an OC
+native run. PM independently verified candidate archive/checksums, portable
+library configuration and PDF rendering. OC performed offline static checks.
+Static checking and the non-native PDF/SVG exports do not prove native ERC.
+Fitted transistor orientation/manufacturer and component ratings still need
+physical confirmation. No production changes or heater interactions were made.
