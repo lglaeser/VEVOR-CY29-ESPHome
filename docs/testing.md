@@ -316,7 +316,7 @@ The initial operating thresholds were:
 
 | Function | Temperature |
 |---|---:|
-| Diesel heater START | 36°F or below |
+| Diesel heater START | Below 36°F |
 | Increase heating level | Below 35°F |
 | Decrease heating level | Above 38°F |
 | Diesel heater STOP | Above 41°F |
