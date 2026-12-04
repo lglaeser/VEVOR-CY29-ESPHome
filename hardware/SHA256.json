@@ -1,11 +1,15 @@
 {
-  "Diesel1-v1.1-as-built.kicad_sch": "7de2961b283a75962854485aaa309fa92d94529b4eff5b4d3787df5c66d96109",
-  "Diesel1-v1.1-as-built.pdf": "8efd1d26bc82c995356a639464c762e7beb256fd5a6f800e9039823ad991fa8a",
-  "Diesel1-v1.1-as-built.svg": "f7bd915b89f6c556d7815f038c97ee7db7d67c044dd8aa4f0c8c959d17055be7",
-  "VERIFICATION.md": "654a4a0137b426ee3313ee7286d3f3f9666c67d8e1cb8697f253e01273e2b543",
-  "circuit-definition.json": "5e1250a906034e276bd6cdd91b9510534327a17acaedf4cbecc68a9f6ba57101",
+  "Diesel1-v1.1-as-built.kicad_pro": "97d97a99584edb6e7cd8dc7031f049b386db51253f8470a91b75d581de31e68a",
+  "Diesel1-v1.1-as-built.kicad_sch": "0d7383ae2c269114c4dc3e8c54c731d8ee205d97aa1e591c8cf1babd7d0a9acd",
+  "Diesel1-v1.1-as-built.pdf": "c4689f4f09d6513f9b5b8ab71a4fb7ed73ef1c547ad6fbb09dc12803d2502842",
+  "Diesel1-v1.1-as-built.svg": "c2bb77cd8b497b51612b1b674b05586d3b32cfcaed972e5e5875540040f001e3",
+  "Diesel1.kicad_sym": "afc658b0a716374462c9a03d5ccc284a974e98b34451d5028ebf9aef141b6a97",
+  "README.md": "1aa11e4017c8f86a4aa5bd05f9b2df7f65d7a49108911362f55d44242060b95d",
+  "VERIFICATION.md": "1cdc3b28c6b8f1767e985038c99d43d8546c59b212c37e11cd9bf4d1bbdd1e5b",
+  "circuit-definition.json": "196c30eb73470483c9edd104825aa0fa9fdf913a1df119217b9cad2c101e03d6",
   "component-inventory.csv": "11ef482d4c06345cae12c9c35e23a3354ea2837cdb647a651343a2d0829db6fd",
-  "connectivity-check.json": "7f908c94ade26c96e7e97310f05fb959a882ec0d34c79108077bd6e7c315aaab",
-  "docs/hardware.md": "60c6cd4d727c784acde874d1012b8848f28c0dd3f06bfad1f0f69c6220cf9656",
-  "generate.py": "913e0a87e500d9225df2cd70e3b83d3cd2c21d814693c99c2f7083f5bb0d2433"
+  "connectivity-check.json": "e97d8077b85f2d46a387a8c1db43aea39d29a7e1669e51ef298a5d967c94a951",
+  "docs/hardware.md": "7ffd8583f0f1b92941c1d8c6792785a60fc04c5ba8d953371812733f270a14c9",
+  "generate.py": "249188879aab1cedaf00f4739857ed091d84b33046995af87f4434bafa6521e6",
+  "sym-lib-table": "4000a30d74a195ea95a7dc0296ffb971152a3822248e87e762adcfa9126f6efd"
 }

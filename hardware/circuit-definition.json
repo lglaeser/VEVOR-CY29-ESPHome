@@ -1,10 +1,10 @@
 {
   "title": "Diesel1 v1.1 as-built schematic",
-  "status": "As-Built — Owner Confirmed Circuit; Pending Native KiCad Validation.",
-  "date": "2026-12-03",
+  "status": "As-Built — Owner Confirmed Circuit; Sponsor Native ERC Passed 2026-12-04.",
+  "date": "2026-12-04",
   "paper_mm": [
-    420,
-    297
+    594,
+    420
   ],
   "datasheet": {
     "manufacturer": "Microchip Technology Inc.",
@@ -29,12 +29,12 @@
         {
           "kind": "rect",
           "a": [
-            -4,
-            -1.5
+            -5.08,
+            -1.905
           ],
           "b": [
-            4,
-            1.5
+            5.08,
+            1.905
           ]
         }
       ],
@@ -42,19 +42,19 @@
         {
           "number": "1",
           "name": "",
-          "x": -8,
-          "y": 0,
+          "x": -10.16,
+          "y": 0.0,
           "angle": 0,
-          "length": 4,
+          "length": 5.08,
           "type": "passive"
         },
         {
           "number": "2",
           "name": "",
-          "x": 8,
-          "y": 0,
+          "x": 10.16,
+          "y": 0.0,
           "angle": 180,
-          "length": 4,
+          "length": 5.08,
           "type": "passive"
         }
       ]
@@ -64,12 +64,12 @@
         {
           "kind": "rect",
           "a": [
-            -1.5,
-            -4
+            -1.905,
+            -5.08
           ],
           "b": [
-            1.5,
-            4
+            1.905,
+            5.08
           ]
         }
       ],
@@ -77,19 +77,19 @@
         {
           "number": "1",
           "name": "",
-          "x": 0,
-          "y": -8,
+          "x": 0.0,
+          "y": -10.16,
           "angle": 270,
-          "length": 4,
+          "length": 5.08,
           "type": "passive"
         },
         {
           "number": "2",
           "name": "",
-          "x": 0,
-          "y": 8,
+          "x": 0.0,
+          "y": 10.16,
           "angle": 90,
-          "length": 4,
+          "length": 5.08,
           "type": "passive"
         }
       ]
@@ -99,23 +99,23 @@
         {
           "kind": "line",
           "a": [
-            -3,
-            -1
+            -3.81,
+            -1.27
           ],
           "b": [
-            3,
-            -1
+            3.81,
+            -1.27
           ]
         },
         {
           "kind": "line",
           "a": [
-            -3,
-            1
+            -3.81,
+            1.27
           ],
           "b": [
-            3,
-            1
+            3.81,
+            1.27
           ]
         }
       ],
@@ -123,19 +123,19 @@
         {
           "number": "1",
           "name": "",
-          "x": 0,
-          "y": -7,
+          "x": 0.0,
+          "y": -8.89,
           "angle": 270,
-          "length": 6,
+          "length": 7.62,
           "type": "passive"
         },
         {
           "number": "2",
           "name": "",
-          "x": 0,
-          "y": 7,
+          "x": 0.0,
+          "y": 8.89,
           "angle": 90,
-          "length": 6,
+          "length": 7.62,
           "type": "passive"
         }
       ]
@@ -144,151 +144,151 @@
       "graphics": [
         {
           "kind": "circle",
-          "x": 0,
-          "y": 0,
-          "r": 7
+          "x": 0.0,
+          "y": 0.0,
+          "r": 8.89
         },
         {
           "kind": "line",
           "a": [
-            -4,
-            -4
+            -5.08,
+            -5.08
           ],
           "b": [
-            -4,
-            4
+            -5.08,
+            5.08
           ]
         },
         {
           "kind": "line",
           "a": [
-            -4,
-            0
+            -5.08,
+            0.0
           ],
           "b": [
-            -6,
-            0
+            -7.62,
+            0.0
           ]
         },
         {
           "kind": "line",
           "a": [
-            -1,
-            -5
+            -1.27,
+            -6.35
           ],
           "b": [
-            -1,
-            -2
+            -1.27,
+            -2.54
           ]
         },
         {
           "kind": "line",
           "a": [
-            -1,
-            -1
+            -1.27,
+            -1.27
           ],
           "b": [
-            -1,
-            1
+            -1.27,
+            1.27
           ]
         },
         {
           "kind": "line",
           "a": [
-            -1,
-            2
+            -1.27,
+            2.54
           ],
           "b": [
-            -1,
-            5
+            -1.27,
+            6.35
           ]
         },
         {
           "kind": "line",
           "a": [
-            -1,
-            -4
+            -1.27,
+            -5.08
           ],
           "b": [
-            5,
-            -4
+            6.35,
+            -5.08
           ]
         },
         {
           "kind": "line",
           "a": [
-            5,
-            -4
+            6.35,
+            -5.08
           ],
           "b": [
-            5,
-            -6
+            6.35,
+            -7.62
           ]
         },
         {
           "kind": "line",
           "a": [
-            -1,
-            4
+            -1.27,
+            5.08
           ],
           "b": [
-            5,
-            4
+            6.35,
+            5.08
           ]
         },
         {
           "kind": "line",
           "a": [
-            5,
-            4
+            6.35,
+            5.08
           ],
           "b": [
-            5,
-            6
+            6.35,
+            7.62
           ]
         },
         {
           "kind": "line",
           "a": [
-            -1,
-            0
+            -1.27,
+            0.0
           ],
           "b": [
-            3,
-            0
+            3.81,
+            0.0
           ]
         },
         {
           "kind": "line",
           "a": [
-            3,
-            0
+            3.81,
+            0.0
           ],
           "b": [
-            3,
-            4
+            3.81,
+            5.08
           ]
         },
         {
           "kind": "line",
           "a": [
-            -1,
-            0
+            -1.27,
+            0.0
           ],
           "b": [
-            0.8,
-            -0.9
+            1.016,
+            -1.143
           ]
         },
         {
           "kind": "line",
           "a": [
-            -1,
-            0
+            -1.27,
+            0.0
           ],
           "b": [
-            0.8,
-            0.9
+            1.016,
+            1.143
           ]
         }
       ],
@@ -296,28 +296,28 @@
         {
           "number": "1",
           "name": "S",
-          "x": 5,
-          "y": 10,
+          "x": 6.35,
+          "y": 12.7,
           "angle": 90,
-          "length": 4,
+          "length": 5.08,
           "type": "passive"
         },
         {
           "number": "2",
           "name": "G",
-          "x": -10,
-          "y": 0,
+          "x": -12.7,
+          "y": 0.0,
           "angle": 0,
-          "length": 4,
+          "length": 5.08,
           "type": "input"
         },
         {
           "number": "3",
           "name": "D",
-          "x": 5,
-          "y": -10,
+          "x": 6.35,
+          "y": -12.7,
           "angle": 270,
-          "length": 4,
+          "length": 5.08,
           "type": "passive"
         }
       ]
@@ -327,52 +327,52 @@
         {
           "kind": "rect",
           "a": [
-            -30,
-            -28
+            -38.1,
+            -35.56
           ],
           "b": [
-            30,
-            28
+            38.1,
+            35.56
           ]
         },
         {
           "kind": "text",
           "text": "TEYLETEN ROBOT",
-          "x": -25,
-          "y": -19,
-          "size": 2.6,
+          "x": -31.75,
+          "y": -24.13,
+          "size": 3.302,
           "bold": true
         },
         {
           "kind": "text",
           "text": "ESP32-WROOM-32",
-          "x": -25,
-          "y": -14,
-          "size": 2.6,
+          "x": -31.75,
+          "y": -17.78,
+          "size": 3.302,
           "bold": false
         },
         {
           "kind": "text",
           "text": "38-pin development board",
-          "x": -25,
-          "y": -9,
-          "size": 2.1,
+          "x": -31.75,
+          "y": -11.43,
+          "size": 2.667,
           "bold": false
         },
         {
           "kind": "text",
           "text": "Onboard 5 V -> 3.3 V regulator",
-          "x": -25,
-          "y": 15,
-          "size": 2.1,
+          "x": -31.75,
+          "y": 19.05,
+          "size": 2.667,
           "bold": false
         },
         {
           "kind": "text",
           "text": "USED SIGNALS ONLY / NOT HEADER ORDER",
-          "x": -25,
-          "y": 22,
-          "size": 1.7,
+          "x": -31.75,
+          "y": 27.94,
+          "size": 2.159,
           "bold": false
         }
       ],
@@ -380,55 +380,55 @@
         {
           "number": "5V",
           "name": "5V input",
-          "x": -38,
-          "y": -3,
+          "x": -48.26,
+          "y": -3.81,
           "angle": 0,
-          "length": 8,
+          "length": 10.16,
           "type": "power_in"
         },
         {
           "number": "GND",
           "name": "GND",
-          "x": -38,
-          "y": 7,
+          "x": -48.26,
+          "y": 8.89,
           "angle": 0,
-          "length": 8,
+          "length": 10.16,
           "type": "power_in"
         },
         {
           "number": "3V3",
           "name": "3V3 output",
-          "x": 38,
-          "y": -3,
+          "x": 48.26,
+          "y": -3.81,
           "angle": 180,
-          "length": 8,
+          "length": 10.16,
           "type": "power_out"
         },
         {
           "number": "GPIO16",
           "name": "GPIO16 RX",
-          "x": 38,
-          "y": 5,
+          "x": 48.26,
+          "y": 6.35,
           "angle": 180,
-          "length": 8,
+          "length": 10.16,
           "type": "input"
         },
         {
           "number": "GPIO17",
           "name": "GPIO17 TX",
-          "x": 38,
-          "y": 13,
+          "x": 48.26,
+          "y": 16.51,
           "angle": 180,
-          "length": 8,
+          "length": 10.16,
           "type": "output"
         },
         {
           "number": "GPIO18",
           "name": "GPIO18 1-Wire",
-          "x": 38,
-          "y": 21,
+          "x": 48.26,
+          "y": 26.67,
           "angle": 180,
-          "length": 8,
+          "length": 10.16,
           "type": "bidirectional"
         }
       ]
@@ -438,20 +438,20 @@
         {
           "kind": "rect",
           "a": [
-            -12,
-            -16
+            -15.24,
+            -20.32
           ],
           "b": [
-            12,
-            16
+            15.24,
+            20.32
           ]
         },
         {
           "kind": "text",
           "text": "HEATER",
-          "x": -9,
-          "y": -10,
-          "size": 2.3,
+          "x": -11.43,
+          "y": -12.7,
+          "size": 2.921,
           "bold": true
         }
       ],
@@ -459,28 +459,28 @@
         {
           "number": "5V",
           "name": "5V",
-          "x": 20,
-          "y": -3,
+          "x": 25.4,
+          "y": -3.81,
           "angle": 180,
-          "length": 8,
+          "length": 10.16,
           "type": "power_out"
         },
         {
           "number": "GND",
           "name": "GND",
-          "x": 20,
-          "y": 5,
+          "x": 25.4,
+          "y": 6.35,
           "angle": 180,
-          "length": 8,
+          "length": 10.16,
           "type": "passive"
         },
         {
           "number": "DATA",
           "name": "DATA",
-          "x": 20,
-          "y": 13,
+          "x": 25.4,
+          "y": 16.51,
           "angle": 180,
-          "length": 8,
+          "length": 10.16,
           "type": "bidirectional"
         }
       ]
@@ -490,28 +490,28 @@
         {
           "kind": "rect",
           "a": [
-            -14,
-            -18
+            -17.78,
+            -22.86
           ],
           "b": [
-            14,
-            18
+            17.78,
+            22.86
           ]
         },
         {
           "kind": "text",
           "text": "SENSOR",
-          "x": -11,
-          "y": -12,
-          "size": 2.3,
+          "x": -13.97,
+          "y": -15.24,
+          "size": 2.921,
           "bold": true
         },
         {
           "kind": "text",
           "text": "CABLE",
-          "x": -11,
-          "y": -8,
-          "size": 2.3,
+          "x": -13.97,
+          "y": -10.16,
+          "size": 2.921,
           "bold": false
         }
       ],
@@ -519,28 +519,28 @@
         {
           "number": "VDD",
           "name": "VDD red",
-          "x": 22,
-          "y": -2,
+          "x": 27.94,
+          "y": -2.54,
           "angle": 180,
-          "length": 8,
+          "length": 10.16,
           "type": "passive"
         },
         {
           "number": "DATA",
           "name": "DATA yellow",
-          "x": 22,
-          "y": 6,
+          "x": 27.94,
+          "y": 7.62,
           "angle": 180,
-          "length": 8,
+          "length": 10.16,
           "type": "bidirectional"
         },
         {
           "number": "GND",
           "name": "GND black",
-          "x": 22,
-          "y": 14,
+          "x": 27.94,
+          "y": 17.78,
           "angle": 180,
-          "length": 8,
+          "length": 10.16,
           "type": "passive"
         }
       ]
@@ -550,28 +550,28 @@
         {
           "kind": "rect",
           "a": [
-            -15,
-            -12
+            -19.05,
+            -15.24
           ],
           "b": [
-            15,
-            12
+            19.05,
+            15.24
           ]
         },
         {
           "kind": "text",
           "text": "DS18B20",
-          "x": -12,
-          "y": 0,
-          "size": 2.8,
+          "x": -15.24,
+          "y": 0.0,
+          "size": 3.556,
           "bold": true
         },
         {
           "kind": "text",
           "text": "Logical pins",
-          "x": -12,
-          "y": 5,
-          "size": 1.9,
+          "x": -15.24,
+          "y": 6.35,
+          "size": 2.413,
           "bold": false
         }
       ],
@@ -579,29 +579,102 @@
         {
           "number": "VDD",
           "name": "VDD 3.3V",
-          "x": 0,
-          "y": -20,
+          "x": 0.0,
+          "y": -25.4,
           "angle": 270,
-          "length": 8,
+          "length": 10.16,
           "type": "power_in"
         },
         {
           "number": "DQ",
           "name": "DQ",
-          "x": -23,
-          "y": 0,
+          "x": -29.21,
+          "y": 0.0,
           "angle": 0,
-          "length": 8,
+          "length": 10.16,
           "type": "bidirectional"
         },
         {
           "number": "GND",
           "name": "GND",
-          "x": 0,
-          "y": 20,
+          "x": 0.0,
+          "y": 25.4,
           "angle": 90,
-          "length": 8,
+          "length": 10.16,
           "type": "power_in"
+        }
+      ]
+    },
+    "PWR_FLAG": {
+      "power": true,
+      "in_bom": false,
+      "graphics": [
+        {
+          "kind": "line",
+          "a": [
+            0,
+            0
+          ],
+          "b": [
+            0,
+            -5.08
+          ]
+        },
+        {
+          "kind": "line",
+          "a": [
+            0,
+            -5.08
+          ],
+          "b": [
+            -2.54,
+            -3.81
+          ]
+        },
+        {
+          "kind": "line",
+          "a": [
+            -2.54,
+            -3.81
+          ],
+          "b": [
+            0,
+            -2.54
+          ]
+        },
+        {
+          "kind": "line",
+          "a": [
+            0,
+            -2.54
+          ],
+          "b": [
+            2.54,
+            -3.81
+          ]
+        },
+        {
+          "kind": "line",
+          "a": [
+            2.54,
+            -3.81
+          ],
+          "b": [
+            0,
+            -5.08
+          ]
+        }
+      ],
+      "pins": [
+        {
+          "number": "1",
+          "name": "pwr",
+          "x": 0,
+          "y": 0,
+          "angle": 90,
+          "length": 0,
+          "type": "power_out",
+          "hide": true
         }
       ]
     }
@@ -611,8 +684,8 @@
       "ref": "J1",
       "value": "Heater communication (logical)",
       "lib": "Heater_Logical",
-      "x": 27,
-      "y": 65,
+      "x": 34.29,
+      "y": 82.55,
       "pins": {
         "5V": "HEATER_5V",
         "GND": "GND",
@@ -620,16 +693,16 @@
       },
       "status": "Logical labels only; physical connector orientation/pinout pending",
       "field": [
-        15,
-        89
+        19.05,
+        113.03
       ]
     },
     {
       "ref": "U1",
       "value": "Teyleten Robot ESP32-WROOM-32, 38-pin",
       "lib": "ESP32_Used_Signals_Logical",
-      "x": 137,
-      "y": 65,
+      "x": 173.99,
+      "y": 82.55,
       "pins": {
         "5V": "HEATER_5V",
         "GND": "GND",
@@ -640,48 +713,48 @@
       },
       "status": "Owner-confirmed board; symbol uses logical signal IDs, not physical header positions",
       "field": [
-        107,
-        34
+        135.89,
+        43.18
       ]
     },
     {
       "ref": "C1",
       "value": "10 uF",
       "lib": "Capacitor",
-      "x": 77,
-      "y": 54,
+      "x": 97.79,
+      "y": 68.58,
       "pins": {
         "1": "HEATER_5V",
         "2": "GND"
       },
       "status": "Owner confirmed installed across incoming 5V and GND",
       "field": [
-        82,
-        53
+        104.14,
+        67.31
       ]
     },
     {
       "ref": "C2",
       "value": "100 nF",
       "lib": "Capacitor",
-      "x": 77,
-      "y": 81,
+      "x": 97.79,
+      "y": 102.87,
       "pins": {
         "1": "HEATER_5V",
         "2": "GND"
       },
       "status": "Owner confirmed installed across incoming 5V and GND",
       "field": [
-        82,
-        80
+        104.14,
+        101.6
       ]
     },
     {
       "ref": "Q2",
       "value": "2N7000 / TO-92",
       "lib": "2N7000_Microchip_TO92",
-      "x": 105,
-      "y": 155,
+      "x": 133.35,
+      "y": 196.85,
       "pins": {
         "1": "GND",
         "2": "HEATER_DATA",
@@ -689,8 +762,8 @@
       },
       "status": "Owner-confirmed Allecin-supplied through-hole 2N7000; Microchip DS20005695A is the pinout reference only; installed manufacturer not established",
       "field": [
-        119,
-        155
+        151.13,
+        196.85
       ],
       "supplier": "Allecin",
       "manufacturer": "Not established"
@@ -699,56 +772,56 @@
       "ref": "R1",
       "value": "1 kOhm",
       "lib": "Resistor_V",
-      "x": 110,
-      "y": 127,
+      "x": 139.7,
+      "y": 161.29,
       "pins": {
         "1": "V3V3",
         "2": "RX_DRAIN"
       },
       "status": "Owner-confirmed RX pull-up",
       "field": [
-        115,
-        126
+        146.05,
+        160.02
       ]
     },
     {
       "ref": "R2",
       "value": "100 Ohm",
       "lib": "Resistor_H",
-      "x": 155,
-      "y": 145,
+      "x": 196.85,
+      "y": 184.15,
       "pins": {
         "1": "RX_DRAIN",
         "2": "GPIO16_RX"
       },
       "status": "Owner-confirmed RX series resistor",
       "field": [
-        146,
-        137
+        185.42,
+        173.99
       ]
     },
     {
       "ref": "R5",
       "value": "10 kOhm",
       "lib": "Resistor_V",
-      "x": 42,
-      "y": 142,
+      "x": 53.34,
+      "y": 180.34,
       "pins": {
         "1": "HEATER_5V",
         "2": "HEATER_DATA"
       },
       "status": "Owner-confirmed heater DATA pull-up to 5 V",
       "field": [
-        48,
-        141
+        60.96,
+        179.07
       ]
     },
     {
       "ref": "Q1",
       "value": "2N7000 / TO-92",
       "lib": "2N7000_Microchip_TO92",
-      "x": 315,
-      "y": 155,
+      "x": 400.05,
+      "y": 196.85,
       "pins": {
         "1": "GND",
         "2": "TX_GATE",
@@ -756,8 +829,8 @@
       },
       "status": "Owner-confirmed Allecin-supplied through-hole 2N7000; Microchip DS20005695A is the pinout reference only; installed manufacturer not established",
       "field": [
-        329,
-        155
+        417.83,
+        196.85
       ],
       "supplier": "Allecin",
       "manufacturer": "Not established"
@@ -766,56 +839,56 @@
       "ref": "R3",
       "value": "1 kOhm",
       "lib": "Resistor_V",
-      "x": 320,
-      "y": 127,
+      "x": 406.4,
+      "y": 161.29,
       "pins": {
         "1": "HEATER_DATA",
         "2": "TX_DRAIN"
       },
       "status": "Owner-confirmed DATA-to-TX-drain series resistor",
       "field": [
-        325,
-        126
+        412.75,
+        160.02
       ]
     },
     {
       "ref": "R4",
       "value": "100 Ohm",
       "lib": "Resistor_H",
-      "x": 270,
-      "y": 155,
+      "x": 342.9,
+      "y": 196.85,
       "pins": {
         "1": "GPIO17_TX",
         "2": "TX_GATE"
       },
       "status": "Owner-confirmed TX gate series resistor",
       "field": [
-        260,
-        147
+        330.2,
+        186.69
       ]
     },
     {
       "ref": "R6",
       "value": "49 kOhm",
       "lib": "Resistor_V",
-      "x": 295,
-      "y": 178,
+      "x": 374.65,
+      "y": 226.06,
       "pins": {
         "1": "TX_GATE",
         "2": "GND"
       },
       "status": "Owner-confirmed later TX gate-to-ground addition; reference newly assigned",
       "field": [
-        270,
-        178
+        342.9,
+        226.06
       ]
     },
     {
       "ref": "J2",
       "value": "3-conductor temperature cable",
       "lib": "Sensor_Cable_Logical",
-      "x": 29,
-      "y": 237,
+      "x": 36.83,
+      "y": 300.99,
       "pins": {
         "VDD": "V3V3",
         "DATA": "ONEWIRE_DATA",
@@ -823,16 +896,16 @@
       },
       "status": "Owner confirmed red=3.3V, yellow=GPIO18 DATA (centre), black=GND; physical connector numbering unverified",
       "field": [
-        15,
-        260
+        19.05,
+        330.2
       ]
     },
     {
       "ref": "U2",
       "value": "DS18B20",
       "lib": "DS18B20_Logical",
-      "x": 167,
-      "y": 243,
+      "x": 212.09,
+      "y": 308.61,
       "pins": {
         "VDD": "V3V3",
         "DQ": "ONEWIRE_DATA",
@@ -840,376 +913,376 @@
       },
       "status": "Owner confirmed VDD=3.3V, DQ=GPIO18, GND=common ground",
       "field": [
-        182,
-        243
+        231.14,
+        308.61
       ]
     },
     {
       "ref": "R7",
       "value": "4.7 kOhm",
       "lib": "Resistor_V",
-      "x": 112,
-      "y": 217,
+      "x": 142.24,
+      "y": 275.59,
       "pins": {
         "1": "V3V3",
         "2": "ONEWIRE_DATA"
       },
       "status": "Owner confirmed 4.7 kOhm between GPIO18 DATA and 3.3V; documentation designator",
       "field": [
-        118,
-        216
+        149.86,
+        274.32
       ]
     }
   ],
   "wires": [
     [
       [
-        47,
-        62
+        59.69,
+        78.74
       ],
       [
-        57,
-        62
+        72.39,
+        78.74
       ]
     ],
     [
       [
-        47,
-        70
+        59.69,
+        88.9
       ],
       [
-        57,
-        70
+        72.39,
+        88.9
       ]
     ],
     [
       [
-        47,
-        78
+        59.69,
+        99.06
       ],
       [
-        57,
-        78
+        72.39,
+        99.06
       ]
     ],
     [
       [
-        99,
-        62
+        125.73,
+        78.74
       ],
       [
-        91,
-        62
+        115.57,
+        78.74
       ]
     ],
     [
       [
-        99,
-        72
+        125.73,
+        91.44
       ],
       [
-        91,
-        72
+        115.57,
+        91.44
       ]
     ],
     [
       [
-        175,
-        62
+        222.25,
+        78.74
       ],
       [
-        183,
-        62
+        232.41,
+        78.74
       ]
     ],
     [
       [
-        175,
-        70
+        222.25,
+        88.9
       ],
       [
-        183,
-        70
+        232.41,
+        88.9
       ]
     ],
     [
       [
-        175,
-        78
+        222.25,
+        99.06
       ],
       [
-        183,
-        78
+        232.41,
+        99.06
       ]
     ],
     [
       [
-        175,
-        86
+        222.25,
+        109.22
       ],
       [
-        183,
-        86
+        232.41,
+        109.22
       ]
     ],
     [
       [
-        77,
-        47
+        97.79,
+        59.69
       ],
       [
-        77,
-        43
+        97.79,
+        54.61
       ]
     ],
     [
       [
-        77,
-        61
+        97.79,
+        77.47
       ],
       [
-        77,
-        65
+        97.79,
+        82.55
       ]
     ],
     [
       [
-        77,
-        74
+        97.79,
+        93.98
       ],
       [
-        77,
-        70
+        97.79,
+        88.9
       ]
     ],
     [
       [
-        77,
-        88
+        97.79,
+        111.76
       ],
       [
-        77,
-        92
+        97.79,
+        116.84
       ]
     ],
     [
       [
-        42,
-        134
+        53.34,
+        170.18
       ],
       [
-        42,
-        127
+        53.34,
+        161.29
       ]
     ],
     [
       [
-        42,
-        150
+        53.34,
+        190.5
       ],
       [
-        42,
-        158
+        53.34,
+        200.66
       ]
     ],
     [
       [
-        110,
-        119
+        139.7,
+        151.13
       ],
       [
-        110,
-        114
+        139.7,
+        144.78
       ]
     ],
     [
       [
-        110,
-        135
+        139.7,
+        171.45
       ],
       [
-        110,
-        145
+        139.7,
+        184.15
       ]
     ],
     [
       [
-        110,
-        145
+        139.7,
+        184.15
       ],
       [
-        147,
-        145
+        186.69,
+        184.15
       ]
     ],
     [
       [
-        163,
-        145
+        207.01,
+        184.15
       ],
       [
-        176,
-        145
+        223.52,
+        184.15
       ]
     ],
     [
       [
-        95,
-        155
+        120.65,
+        196.85
       ],
       [
-        77,
-        155
+        97.79,
+        196.85
       ]
     ],
     [
       [
-        110,
-        165
+        139.7,
+        209.55
       ],
       [
-        110,
-        179
+        139.7,
+        227.33
       ]
     ],
     [
       [
-        320,
-        119
+        406.4,
+        151.13
       ],
       [
-        320,
-        114
+        406.4,
+        144.78
       ]
     ],
     [
       [
-        320,
-        135
+        406.4,
+        171.45
       ],
       [
-        320,
-        145
+        406.4,
+        184.15
       ]
     ],
     [
       [
-        262,
-        155
+        332.74,
+        196.85
       ],
       [
-        250,
-        155
+        317.5,
+        196.85
       ]
     ],
     [
       [
-        278,
-        155
+        353.06,
+        196.85
       ],
       [
-        305,
-        155
+        387.35,
+        196.85
       ]
     ],
     [
       [
-        295,
-        155
+        374.65,
+        196.85
       ],
       [
-        295,
-        170
+        374.65,
+        215.9
       ]
     ],
     [
       [
-        295,
-        186
+        374.65,
+        236.22
       ],
       [
-        295,
-        192
+        374.65,
+        243.84
       ]
     ],
     [
       [
-        320,
-        165
+        406.4,
+        209.55
       ],
       [
-        320,
-        192
+        406.4,
+        243.84
       ]
     ],
     [
       [
-        51,
-        235
+        64.77,
+        298.45
       ],
       [
-        60,
-        235
+        76.2,
+        298.45
       ]
     ],
     [
       [
-        51,
-        243
+        64.77,
+        308.61
       ],
       [
-        144,
-        243
+        182.88,
+        308.61
       ]
     ],
     [
       [
-        112,
-        225
+        142.24,
+        285.75
       ],
       [
-        112,
-        243
+        142.24,
+        308.61
       ]
     ],
     [
       [
-        112,
-        209
+        142.24,
+        265.43
       ],
       [
-        112,
-        205
+        142.24,
+        260.35
       ]
     ],
     [
       [
-        51,
-        251
+        64.77,
+        318.77
       ],
       [
-        60,
-        251
+        76.2,
+        318.77
       ]
     ],
     [
       [
-        167,
-        223
+        212.09,
+        283.21
       ],
       [
-        167,
-        213
+        212.09,
+        270.51
       ]
     ],
     [
       [
-        167,
-        263
+        212.09,
+        334.01
       ],
       [
-        167,
-        269
+        212.09,
+        341.63
       ]
     ]
   ],
@@ -1217,790 +1290,805 @@
     {
       "net": "HEATER_5V",
       "at": [
-        57,
-        62
+        72.39,
+        78.74
       ]
     },
     {
       "net": "GND",
       "at": [
-        57,
-        70
+        72.39,
+        88.9
       ]
     },
     {
       "net": "HEATER_DATA",
       "at": [
-        57,
-        78
+        72.39,
+        99.06
       ]
     },
     {
       "net": "HEATER_5V",
       "at": [
-        91,
-        62
+        115.57,
+        78.74
       ]
     },
     {
       "net": "GND",
       "at": [
-        91,
-        72
+        115.57,
+        91.44
       ]
     },
     {
       "net": "V3V3",
       "at": [
-        183,
-        62
+        232.41,
+        78.74
       ]
     },
     {
       "net": "GPIO16_RX",
       "at": [
-        183,
-        70
+        232.41,
+        88.9
       ]
     },
     {
       "net": "GPIO17_TX",
       "at": [
-        183,
-        78
+        232.41,
+        99.06
       ]
     },
     {
       "net": "ONEWIRE_DATA",
       "at": [
-        183,
-        86
+        232.41,
+        109.22
       ]
     },
     {
       "net": "HEATER_5V",
       "at": [
-        77,
-        43
+        97.79,
+        54.61
       ]
     },
     {
       "net": "GND",
       "at": [
-        77,
-        65
+        97.79,
+        82.55
       ]
     },
     {
       "net": "HEATER_5V",
       "at": [
-        77,
-        70
+        97.79,
+        88.9
       ]
     },
     {
       "net": "GND",
       "at": [
-        77,
-        92
+        97.79,
+        116.84
       ]
     },
     {
       "net": "HEATER_5V",
       "at": [
-        42,
-        127
+        53.34,
+        161.29
       ]
     },
     {
       "net": "HEATER_DATA",
       "at": [
-        42,
-        158
+        53.34,
+        200.66
       ]
     },
     {
       "net": "V3V3",
       "at": [
-        110,
-        114
+        139.7,
+        144.78
       ]
     },
     {
       "net": "RX_DRAIN",
       "at": [
-        110,
-        145
+        139.7,
+        184.15
       ]
     },
     {
       "net": "GPIO16_RX",
       "at": [
-        176,
-        145
+        223.52,
+        184.15
       ]
     },
     {
       "net": "HEATER_DATA",
       "at": [
-        77,
-        155
+        97.79,
+        196.85
       ]
     },
     {
       "net": "GND",
       "at": [
-        110,
-        179
+        139.7,
+        227.33
       ]
     },
     {
       "net": "HEATER_DATA",
       "at": [
-        320,
-        114
+        406.4,
+        144.78
       ]
     },
     {
       "net": "TX_DRAIN",
       "at": [
-        320,
-        145
+        406.4,
+        184.15
       ]
     },
     {
       "net": "GPIO17_TX",
       "at": [
-        250,
-        155
+        317.5,
+        196.85
       ]
     },
     {
       "net": "TX_GATE",
       "at": [
-        295,
-        155
+        374.65,
+        196.85
       ]
     },
     {
       "net": "GND",
       "at": [
-        295,
-        192
+        374.65,
+        243.84
       ]
     },
     {
       "net": "GND",
       "at": [
-        320,
-        192
+        406.4,
+        243.84
       ]
     },
     {
       "net": "V3V3",
       "at": [
-        60,
-        235
+        76.2,
+        298.45
       ]
     },
     {
       "net": "ONEWIRE_DATA",
       "at": [
-        70,
-        243
+        88.9,
+        308.61
       ]
     },
     {
       "net": "V3V3",
       "at": [
-        112,
-        205
+        142.24,
+        260.35
       ]
     },
     {
       "net": "GND",
       "at": [
-        60,
-        251
+        76.2,
+        318.77
       ]
     },
     {
       "net": "V3V3",
       "at": [
-        167,
-        213
+        212.09,
+        270.51
       ]
     },
     {
       "net": "GND",
       "at": [
-        167,
-        269
+        212.09,
+        341.63
+      ]
+    },
+    {
+      "net": "GND",
+      "at": [
+        257.81,
+        123.19
       ]
     }
   ],
   "junctions": [
     [
-      110,
-      145
+      139.7,
+      184.15
     ],
     [
-      295,
-      155
+      374.65,
+      196.85
     ],
     [
-      112,
-      243
+      142.24,
+      308.61
     ]
   ],
   "notes": [
     {
       "kind": "text",
       "text": "VEVOR-CY29-ESPHome | Diesel1 v1.1 as-built schematic",
-      "x": 10,
-      "y": 11,
-      "size": 4.3,
+      "x": 12.7,
+      "y": 13.97,
+      "size": 5.461,
       "bold": true
     },
     {
       "kind": "text",
-      "text": "As-Built — Owner Confirmed Circuit; Pending Native KiCad Validation.",
-      "x": 10,
-      "y": 19,
-      "size": 3.0,
+      "text": "As-Built — Owner Confirmed Circuit; Sponsor Native ERC Passed 2026-12-04.",
+      "x": 12.7,
+      "y": 24.13,
+      "size": 3.81,
       "bold": true
     },
     {
       "kind": "text",
-      "text": "Owner-confirmed protoboard circuit. Independent review reported: no discrepancies. Native validation/ERC NOT performed.",
-      "x": 10,
-      "y": 25,
-      "size": 2.5,
+      "text": "Original ERC: 66 findings. Sponsor Windows KiCad ERC passed 2026-12-04: 0 errors, 0 warnings.",
+      "x": 12.7,
+      "y": 31.75,
+      "size": 3.175,
       "bold": false
     },
     {
       "kind": "text",
       "text": "POWER / DEVELOPMENT BOARD",
-      "x": 10,
-      "y": 34,
-      "size": 3.1,
+      "x": 12.7,
+      "y": 43.18,
+      "size": 3.937,
       "bold": true
     },
     {
       "kind": "text",
       "text": "C1: 10 uF and C2: 100 nF installed across incoming 5 V and GND; owner confirmed.",
-      "x": 10,
-      "y": 99,
-      "size": 2.3,
+      "x": 12.7,
+      "y": 125.73,
+      "size": 2.921,
       "bold": false
     },
     {
       "kind": "text",
       "text": "No external regulator. HEATER_5V feeds board 5V input; onboard regulator supplies V3V3.",
-      "x": 10,
-      "y": 105,
-      "size": 2.2,
+      "x": 12.7,
+      "y": 133.35,
+      "size": 2.794,
       "bold": false
     },
     {
       "kind": "text",
       "text": "RX — transistor inverter",
-      "x": 10,
-      "y": 114,
-      "size": 3.1,
+      "x": 12.7,
+      "y": 144.78,
+      "size": 3.937,
       "bold": true
     },
     {
       "kind": "text",
       "text": "TX — pull-down interface",
-      "x": 225,
-      "y": 114,
-      "size": 3.1,
+      "x": 285.75,
+      "y": 144.78,
+      "size": 3.937,
       "bold": true
     },
     {
       "kind": "text",
       "text": "Q2: Gate 2 / Source 1 / Drain 3",
-      "x": 10,
-      "y": 185,
-      "size": 2.3,
+      "x": 12.7,
+      "y": 234.95,
+      "size": 2.921,
       "bold": false
     },
     {
       "kind": "text",
       "text": "Q1: Gate 2 / Source 1 / Drain 3; GPIO17 idle LOW releases DATA.",
-      "x": 225,
-      "y": 199,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 252.73,
+      "size": 2.794,
       "bold": false
     },
     {
       "kind": "text",
       "text": "Common ground. Heater DATA is NOT wired directly to an ESP32 GPIO.",
-      "x": 10,
-      "y": 193,
-      "size": 2.3,
+      "x": 12.7,
+      "y": 245.11,
+      "size": 2.921,
       "bold": false
     },
     {
       "kind": "text",
       "text": "DS18B20 / GPIO18 — OWNER-CONFIRMED WIRING",
-      "x": 10,
-      "y": 201,
-      "size": 2.8,
+      "x": 12.7,
+      "y": 255.27,
+      "size": 3.556,
       "bold": true
     },
     {
       "kind": "text",
       "text": "Red = 3.3 V | Yellow = DATA / GPIO18 (centre conductor) | Black = GND",
-      "x": 10,
-      "y": 277,
-      "size": 2.3,
+      "x": 12.7,
+      "y": 351.79,
+      "size": 2.921,
       "bold": false
     },
     {
       "kind": "text",
       "text": "R7: 4.7 kOhm from GPIO18 DATA to 3.3 V. Connector labels are logical, not pin numbers.",
-      "x": 10,
-      "y": 283,
-      "size": 2.3,
+      "x": 12.7,
+      "y": 359.41,
+      "size": 2.921,
       "bold": false
     },
     {
       "kind": "text",
       "text": "OUTSTANDING VALIDATION LIMITATIONS",
-      "x": 225,
-      "y": 211,
-      "size": 2.8,
+      "x": 285.75,
+      "y": 267.97,
+      "size": 3.556,
       "bold": true
     },
     {
       "kind": "text",
       "text": "REFERENCE DATASHEET: Microchip 2N7000, DS20005695A (2021)",
-      "x": 225,
-      "y": 247,
-      "size": 2.3,
+      "x": 285.75,
+      "y": 313.69,
+      "size": 2.921,
       "bold": true
     },
     {
       "kind": "text",
       "text": "Table 3-1, p.6: 1 Source; 2 Gate; 3 Drain. Package views: pp.1,9.",
-      "x": 225,
-      "y": 252,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 320.04,
+      "size": 2.794,
       "bold": false
     },
     {
       "kind": "text",
       "text": "Q1/Q2 supplier: Allecin. Installed manufacturer NOT established.",
-      "x": 225,
-      "y": 257,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 326.39,
+      "size": 2.794,
       "bold": false
     },
     {
       "kind": "text",
       "text": "RECORDED MULTIMETER OBSERVATIONS (not logic thresholds)",
-      "x": 225,
-      "y": 265,
-      "size": 2.4,
+      "x": 285.75,
+      "y": 336.55,
+      "size": 3.048,
       "bold": true
     },
     {
       "kind": "text",
       "text": "Heater: 5.04–5.08 V | board rail: 3.33 V | DATA communicating: 2.3–4.8 V",
-      "x": 225,
-      "y": 270,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 342.9,
+      "size": 2.794,
       "bold": false
     },
     {
       "kind": "text",
       "text": "Reference connectors and board pins are LOGICAL identifiers, not physical pin numbers.",
-      "x": 225,
-      "y": 279,
-      "size": 2.1,
+      "x": 285.75,
+      "y": 354.33,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
-      "text": "Owner-confirmed revision • 2026-12-03 • Common source model; no PCB layout.",
-      "x": 225,
-      "y": 285,
-      "size": 2.1,
+      "text": "KiCad accepted status • 2026-12-04 • A2 / 50-mil grid • No physical changes.",
+      "x": 285.75,
+      "y": 361.95,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "COMPONENT INVENTORY",
-      "x": 225,
-      "y": 34,
-      "size": 3.1,
+      "x": 285.75,
+      "y": 43.18,
+      "size": 3.937,
       "bold": true
     },
     {
       "kind": "text",
       "text": "J1",
-      "x": 225,
-      "y": 41.0,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 52.07,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "Heater connector",
-      "x": 249,
-      "y": 41.0,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 52.07,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "Logical 5V / GND / DATA",
-      "x": 326,
-      "y": 41.0,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 52.07,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
       "text": "U1",
-      "x": 225,
-      "y": 45.4,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 57.658,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "Teyleten Robot ESP32-WROOM-32",
-      "x": 249,
-      "y": 45.4,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 57.658,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "38-pin; onboard regulator",
-      "x": 326,
-      "y": 45.4,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 57.658,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
       "text": "Q1 / Q2",
-      "x": 225,
-      "y": 49.8,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 63.246,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "2N7000, through-hole TO-92",
-      "x": 249,
-      "y": 49.8,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 63.246,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "Allecin supplied; 1=S 2=G 3=D",
-      "x": 326,
-      "y": 49.8,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 63.246,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
       "text": "R1",
-      "x": 225,
-      "y": 54.2,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 68.834,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "1 kOhm",
-      "x": 249,
-      "y": 54.2,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 68.834,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "RX drain to 3.3 V",
-      "x": 326,
-      "y": 54.2,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 68.834,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
       "text": "R2",
-      "x": 225,
-      "y": 58.6,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 74.422,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "100 Ohm",
-      "x": 249,
-      "y": 58.6,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 74.422,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "RX drain to GPIO16",
-      "x": 326,
-      "y": 58.6,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 74.422,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
       "text": "R3",
-      "x": 225,
-      "y": 63.0,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 80.01,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "1 kOhm",
-      "x": 249,
-      "y": 63.0,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 80.01,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "TX drain to heater DATA",
-      "x": 326,
-      "y": 63.0,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 80.01,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
       "text": "R4",
-      "x": 225,
-      "y": 67.4,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 85.598,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "100 Ohm",
-      "x": 249,
-      "y": 67.4,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 85.598,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "GPIO17 to TX gate",
-      "x": 326,
-      "y": 67.4,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 85.598,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
       "text": "R5",
-      "x": 225,
-      "y": 71.80000000000001,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 91.186,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "10 kOhm",
-      "x": 249,
-      "y": 71.80000000000001,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 91.186,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "Heater DATA to 5 V",
-      "x": 326,
-      "y": 71.80000000000001,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 91.186,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
       "text": "R6",
-      "x": 225,
-      "y": 76.2,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 96.774,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "49 kOhm",
-      "x": 249,
-      "y": 76.2,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 96.774,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "TX gate to GND; later addition",
-      "x": 326,
-      "y": 76.2,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 96.774,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
       "text": "R7",
-      "x": 225,
-      "y": 80.6,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 102.362,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "4.7 kOhm",
-      "x": 249,
-      "y": 80.6,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 102.362,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "GPIO18 DATA to 3.3 V",
-      "x": 326,
-      "y": 80.6,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 102.362,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
       "text": "C1",
-      "x": 225,
-      "y": 85.0,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 107.95,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "10 uF — installed",
-      "x": 249,
-      "y": 85.0,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 107.95,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "Incoming 5 V to GND",
-      "x": 326,
-      "y": 85.0,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 107.95,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
       "text": "C2",
-      "x": 225,
-      "y": 89.4,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 113.538,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "100 nF — installed",
-      "x": 249,
-      "y": 89.4,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 113.538,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "Incoming 5 V to GND",
-      "x": 326,
-      "y": 89.4,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 113.538,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
       "text": "J2 / U2",
-      "x": 225,
-      "y": 93.80000000000001,
-      "size": 2.2,
+      "x": 285.75,
+      "y": 119.12600000000002,
+      "size": 2.794,
       "bold": true
     },
     {
       "kind": "text",
       "text": "3-wire cable / DS18B20",
-      "x": 249,
-      "y": 93.80000000000001,
-      "size": 2.1,
+      "x": 316.23,
+      "y": 119.12600000000002,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "Red 3.3V / Yellow DATA / Black GND",
-      "x": 326,
-      "y": 93.80000000000001,
-      "size": 2.0,
+      "x": 414.02,
+      "y": 119.12600000000002,
+      "size": 2.54,
       "bold": false
     },
     {
       "kind": "text",
-      "text": "P1  Native KiCad open/save, symbol validation and ERC remain required.",
-      "x": 225,
-      "y": 218.0,
-      "size": 2.1,
+      "text": "P1  Sponsor Windows KiCad ERC passed 2026-12-04: 0 errors, 0 warnings.",
+      "x": 285.75,
+      "y": 276.86,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "P2  Physical connector numbering and mating orientation remain unverified.",
-      "x": 225,
-      "y": 222.3,
-      "size": 2.1,
+      "x": 285.75,
+      "y": 282.321,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "P3  Board symbol shows used signals only, not the full 38-pin header.",
-      "x": 225,
-      "y": 226.6,
-      "size": 2.1,
+      "x": 285.75,
+      "y": 287.782,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "P4  Allecin is supplier; installed transistor manufacturer not established.",
-      "x": 225,
-      "y": 230.9,
-      "size": 2.1,
+      "x": 285.75,
+      "y": 293.243,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "P5  Physical package orientation and component ratings not independently checked.",
-      "x": 225,
-      "y": 235.2,
-      "size": 2.1,
+      "x": 285.75,
+      "y": 298.704,
+      "size": 2.667,
       "bold": false
     },
     {
       "kind": "text",
       "text": "P6  No footprints or PCB layout; SVG/PDF are non-native review exports.",
-      "x": 225,
-      "y": 239.5,
-      "size": 2.1,
+      "x": 285.75,
+      "y": 304.165,
+      "size": 2.667,
+      "bold": false
+    },
+    {
+      "kind": "text",
+      "text": "GND source declaration only",
+      "x": 226.06,
+      "y": 129.54,
+      "size": 2.286,
       "bold": false
     }
   ],
   "pending": [
-    "P1  Native KiCad open/save, symbol validation and ERC remain required.",
+    "P1  Sponsor Windows KiCad ERC passed 2026-12-04: 0 errors, 0 warnings.",
     "P2  Physical connector numbering and mating orientation remain unverified.",
     "P3  Board symbol shows used signals only, not the full 38-pin header.",
     "P4  Allecin is supplier; installed transistor manufacturer not established.",
@@ -2074,9 +2162,9 @@
       "Red 3.3V / Yellow DATA / Black GND"
     ]
   ],
-  "native_kicad_validated": false,
-  "erc_performed": false,
-  "revision": "v1.1 Owner Confirmed",
+  "native_kicad_validated": true,
+  "erc_performed": true,
+  "revision": "v1.1 KiCad Accepted",
   "review": "Owner reports independent schematic review completed with no discrepancies against specified circuit.",
   "sensor_wiring": {
     "red": "V3V3",
@@ -2090,5 +2178,729 @@
     "regulated_rail_v": "3.33",
     "data_communicating_v": "2.3–4.8",
     "method": "owner-recorded multimeter observations, not logic thresholds"
+  },
+  "baseline_physical_contract": {
+    "J1": {
+      "ref": "J1",
+      "value": "Heater communication (logical)",
+      "lib": "Heater_Logical",
+      "pins": {
+        "5V": "HEATER_5V",
+        "GND": "GND",
+        "DATA": "HEATER_DATA"
+      },
+      "status": "Logical labels only; physical connector orientation/pinout pending",
+      "pin_definitions": [
+        {
+          "number": "5V",
+          "name": "5V",
+          "type": "power_out",
+          "angle": 180
+        },
+        {
+          "number": "GND",
+          "name": "GND",
+          "type": "passive",
+          "angle": 180
+        },
+        {
+          "number": "DATA",
+          "name": "DATA",
+          "type": "bidirectional",
+          "angle": 180
+        }
+      ]
+    },
+    "U1": {
+      "ref": "U1",
+      "value": "Teyleten Robot ESP32-WROOM-32, 38-pin",
+      "lib": "ESP32_Used_Signals_Logical",
+      "pins": {
+        "5V": "HEATER_5V",
+        "GND": "GND",
+        "3V3": "V3V3",
+        "GPIO16": "GPIO16_RX",
+        "GPIO17": "GPIO17_TX",
+        "GPIO18": "ONEWIRE_DATA"
+      },
+      "status": "Owner-confirmed board; symbol uses logical signal IDs, not physical header positions",
+      "pin_definitions": [
+        {
+          "number": "5V",
+          "name": "5V input",
+          "type": "power_in",
+          "angle": 0
+        },
+        {
+          "number": "GND",
+          "name": "GND",
+          "type": "power_in",
+          "angle": 0
+        },
+        {
+          "number": "3V3",
+          "name": "3V3 output",
+          "type": "power_out",
+          "angle": 180
+        },
+        {
+          "number": "GPIO16",
+          "name": "GPIO16 RX",
+          "type": "input",
+          "angle": 180
+        },
+        {
+          "number": "GPIO17",
+          "name": "GPIO17 TX",
+          "type": "output",
+          "angle": 180
+        },
+        {
+          "number": "GPIO18",
+          "name": "GPIO18 1-Wire",
+          "type": "bidirectional",
+          "angle": 180
+        }
+      ]
+    },
+    "C1": {
+      "ref": "C1",
+      "value": "10 uF",
+      "lib": "Capacitor",
+      "pins": {
+        "1": "HEATER_5V",
+        "2": "GND"
+      },
+      "status": "Owner confirmed installed across incoming 5V and GND",
+      "pin_definitions": [
+        {
+          "number": "1",
+          "name": "",
+          "type": "passive",
+          "angle": 270
+        },
+        {
+          "number": "2",
+          "name": "",
+          "type": "passive",
+          "angle": 90
+        }
+      ]
+    },
+    "C2": {
+      "ref": "C2",
+      "value": "100 nF",
+      "lib": "Capacitor",
+      "pins": {
+        "1": "HEATER_5V",
+        "2": "GND"
+      },
+      "status": "Owner confirmed installed across incoming 5V and GND",
+      "pin_definitions": [
+        {
+          "number": "1",
+          "name": "",
+          "type": "passive",
+          "angle": 270
+        },
+        {
+          "number": "2",
+          "name": "",
+          "type": "passive",
+          "angle": 90
+        }
+      ]
+    },
+    "Q2": {
+      "ref": "Q2",
+      "value": "2N7000 / TO-92",
+      "lib": "2N7000_Microchip_TO92",
+      "pins": {
+        "1": "GND",
+        "2": "HEATER_DATA",
+        "3": "RX_DRAIN"
+      },
+      "status": "Owner-confirmed Allecin-supplied through-hole 2N7000; Microchip DS20005695A is the pinout reference only; installed manufacturer not established",
+      "supplier": "Allecin",
+      "manufacturer": "Not established",
+      "pin_definitions": [
+        {
+          "number": "1",
+          "name": "S",
+          "type": "passive",
+          "angle": 90
+        },
+        {
+          "number": "2",
+          "name": "G",
+          "type": "input",
+          "angle": 0
+        },
+        {
+          "number": "3",
+          "name": "D",
+          "type": "passive",
+          "angle": 270
+        }
+      ]
+    },
+    "R1": {
+      "ref": "R1",
+      "value": "1 kOhm",
+      "lib": "Resistor_V",
+      "pins": {
+        "1": "V3V3",
+        "2": "RX_DRAIN"
+      },
+      "status": "Owner-confirmed RX pull-up",
+      "pin_definitions": [
+        {
+          "number": "1",
+          "name": "",
+          "type": "passive",
+          "angle": 270
+        },
+        {
+          "number": "2",
+          "name": "",
+          "type": "passive",
+          "angle": 90
+        }
+      ]
+    },
+    "R2": {
+      "ref": "R2",
+      "value": "100 Ohm",
+      "lib": "Resistor_H",
+      "pins": {
+        "1": "RX_DRAIN",
+        "2": "GPIO16_RX"
+      },
+      "status": "Owner-confirmed RX series resistor",
+      "pin_definitions": [
+        {
+          "number": "1",
+          "name": "",
+          "type": "passive",
+          "angle": 0
+        },
+        {
+          "number": "2",
+          "name": "",
+          "type": "passive",
+          "angle": 180
+        }
+      ]
+    },
+    "R5": {
+      "ref": "R5",
+      "value": "10 kOhm",
+      "lib": "Resistor_V",
+      "pins": {
+        "1": "HEATER_5V",
+        "2": "HEATER_DATA"
+      },
+      "status": "Owner-confirmed heater DATA pull-up to 5 V",
+      "pin_definitions": [
+        {
+          "number": "1",
+          "name": "",
+          "type": "passive",
+          "angle": 270
+        },
+        {
+          "number": "2",
+          "name": "",
+          "type": "passive",
+          "angle": 90
+        }
+      ]
+    },
+    "Q1": {
+      "ref": "Q1",
+      "value": "2N7000 / TO-92",
+      "lib": "2N7000_Microchip_TO92",
+      "pins": {
+        "1": "GND",
+        "2": "TX_GATE",
+        "3": "TX_DRAIN"
+      },
+      "status": "Owner-confirmed Allecin-supplied through-hole 2N7000; Microchip DS20005695A is the pinout reference only; installed manufacturer not established",
+      "supplier": "Allecin",
+      "manufacturer": "Not established",
+      "pin_definitions": [
+        {
+          "number": "1",
+          "name": "S",
+          "type": "passive",
+          "angle": 90
+        },
+        {
+          "number": "2",
+          "name": "G",
+          "type": "input",
+          "angle": 0
+        },
+        {
+          "number": "3",
+          "name": "D",
+          "type": "passive",
+          "angle": 270
+        }
+      ]
+    },
+    "R3": {
+      "ref": "R3",
+      "value": "1 kOhm",
+      "lib": "Resistor_V",
+      "pins": {
+        "1": "HEATER_DATA",
+        "2": "TX_DRAIN"
+      },
+      "status": "Owner-confirmed DATA-to-TX-drain series resistor",
+      "pin_definitions": [
+        {
+          "number": "1",
+          "name": "",
+          "type": "passive",
+          "angle": 270
+        },
+        {
+          "number": "2",
+          "name": "",
+          "type": "passive",
+          "angle": 90
+        }
+      ]
+    },
+    "R4": {
+      "ref": "R4",
+      "value": "100 Ohm",
+      "lib": "Resistor_H",
+      "pins": {
+        "1": "GPIO17_TX",
+        "2": "TX_GATE"
+      },
+      "status": "Owner-confirmed TX gate series resistor",
+      "pin_definitions": [
+        {
+          "number": "1",
+          "name": "",
+          "type": "passive",
+          "angle": 0
+        },
+        {
+          "number": "2",
+          "name": "",
+          "type": "passive",
+          "angle": 180
+        }
+      ]
+    },
+    "R6": {
+      "ref": "R6",
+      "value": "49 kOhm",
+      "lib": "Resistor_V",
+      "pins": {
+        "1": "TX_GATE",
+        "2": "GND"
+      },
+      "status": "Owner-confirmed later TX gate-to-ground addition; reference newly assigned",
+      "pin_definitions": [
+        {
+          "number": "1",
+          "name": "",
+          "type": "passive",
+          "angle": 270
+        },
+        {
+          "number": "2",
+          "name": "",
+          "type": "passive",
+          "angle": 90
+        }
+      ]
+    },
+    "J2": {
+      "ref": "J2",
+      "value": "3-conductor temperature cable",
+      "lib": "Sensor_Cable_Logical",
+      "pins": {
+        "VDD": "V3V3",
+        "DATA": "ONEWIRE_DATA",
+        "GND": "GND"
+      },
+      "status": "Owner confirmed red=3.3V, yellow=GPIO18 DATA (centre), black=GND; physical connector numbering unverified",
+      "pin_definitions": [
+        {
+          "number": "VDD",
+          "name": "VDD red",
+          "type": "passive",
+          "angle": 180
+        },
+        {
+          "number": "DATA",
+          "name": "DATA yellow",
+          "type": "bidirectional",
+          "angle": 180
+        },
+        {
+          "number": "GND",
+          "name": "GND black",
+          "type": "passive",
+          "angle": 180
+        }
+      ]
+    },
+    "U2": {
+      "ref": "U2",
+      "value": "DS18B20",
+      "lib": "DS18B20_Logical",
+      "pins": {
+        "VDD": "V3V3",
+        "DQ": "ONEWIRE_DATA",
+        "GND": "GND"
+      },
+      "status": "Owner confirmed VDD=3.3V, DQ=GPIO18, GND=common ground",
+      "pin_definitions": [
+        {
+          "number": "VDD",
+          "name": "VDD 3.3V",
+          "type": "power_in",
+          "angle": 270
+        },
+        {
+          "number": "DQ",
+          "name": "DQ",
+          "type": "bidirectional",
+          "angle": 0
+        },
+        {
+          "number": "GND",
+          "name": "GND",
+          "type": "power_in",
+          "angle": 90
+        }
+      ]
+    },
+    "R7": {
+      "ref": "R7",
+      "value": "4.7 kOhm",
+      "lib": "Resistor_V",
+      "pins": {
+        "1": "V3V3",
+        "2": "ONEWIRE_DATA"
+      },
+      "status": "Owner confirmed 4.7 kOhm between GPIO18 DATA and 3.3V; documentation designator",
+      "pin_definitions": [
+        {
+          "number": "1",
+          "name": "",
+          "type": "passive",
+          "angle": 270
+        },
+        {
+          "number": "2",
+          "name": "",
+          "type": "passive",
+          "angle": 90
+        }
+      ]
+    }
+  },
+  "baseline_pin_connections": [
+    {
+      "reference": "C1",
+      "pin": "1",
+      "net": "HEATER_5V"
+    },
+    {
+      "reference": "C1",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "reference": "C2",
+      "pin": "1",
+      "net": "HEATER_5V"
+    },
+    {
+      "reference": "C2",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "reference": "J1",
+      "pin": "5V",
+      "net": "HEATER_5V"
+    },
+    {
+      "reference": "J1",
+      "pin": "DATA",
+      "net": "HEATER_DATA"
+    },
+    {
+      "reference": "J1",
+      "pin": "GND",
+      "net": "GND"
+    },
+    {
+      "reference": "J2",
+      "pin": "DATA",
+      "net": "ONEWIRE_DATA"
+    },
+    {
+      "reference": "J2",
+      "pin": "GND",
+      "net": "GND"
+    },
+    {
+      "reference": "J2",
+      "pin": "VDD",
+      "net": "V3V3"
+    },
+    {
+      "reference": "Q1",
+      "pin": "1",
+      "net": "GND"
+    },
+    {
+      "reference": "Q1",
+      "pin": "2",
+      "net": "TX_GATE"
+    },
+    {
+      "reference": "Q1",
+      "pin": "3",
+      "net": "TX_DRAIN"
+    },
+    {
+      "reference": "Q2",
+      "pin": "1",
+      "net": "GND"
+    },
+    {
+      "reference": "Q2",
+      "pin": "2",
+      "net": "HEATER_DATA"
+    },
+    {
+      "reference": "Q2",
+      "pin": "3",
+      "net": "RX_DRAIN"
+    },
+    {
+      "reference": "R1",
+      "pin": "1",
+      "net": "V3V3"
+    },
+    {
+      "reference": "R1",
+      "pin": "2",
+      "net": "RX_DRAIN"
+    },
+    {
+      "reference": "R2",
+      "pin": "1",
+      "net": "RX_DRAIN"
+    },
+    {
+      "reference": "R2",
+      "pin": "2",
+      "net": "GPIO16_RX"
+    },
+    {
+      "reference": "R3",
+      "pin": "1",
+      "net": "HEATER_DATA"
+    },
+    {
+      "reference": "R3",
+      "pin": "2",
+      "net": "TX_DRAIN"
+    },
+    {
+      "reference": "R4",
+      "pin": "1",
+      "net": "GPIO17_TX"
+    },
+    {
+      "reference": "R4",
+      "pin": "2",
+      "net": "TX_GATE"
+    },
+    {
+      "reference": "R5",
+      "pin": "1",
+      "net": "HEATER_5V"
+    },
+    {
+      "reference": "R5",
+      "pin": "2",
+      "net": "HEATER_DATA"
+    },
+    {
+      "reference": "R6",
+      "pin": "1",
+      "net": "TX_GATE"
+    },
+    {
+      "reference": "R6",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "reference": "R7",
+      "pin": "1",
+      "net": "V3V3"
+    },
+    {
+      "reference": "R7",
+      "pin": "2",
+      "net": "ONEWIRE_DATA"
+    },
+    {
+      "reference": "U1",
+      "pin": "3V3",
+      "net": "V3V3"
+    },
+    {
+      "reference": "U1",
+      "pin": "5V",
+      "net": "HEATER_5V"
+    },
+    {
+      "reference": "U1",
+      "pin": "GND",
+      "net": "GND"
+    },
+    {
+      "reference": "U1",
+      "pin": "GPIO16",
+      "net": "GPIO16_RX"
+    },
+    {
+      "reference": "U1",
+      "pin": "GPIO17",
+      "net": "GPIO17_TX"
+    },
+    {
+      "reference": "U1",
+      "pin": "GPIO18",
+      "net": "ONEWIRE_DATA"
+    },
+    {
+      "reference": "U2",
+      "pin": "DQ",
+      "net": "ONEWIRE_DATA"
+    },
+    {
+      "reference": "U2",
+      "pin": "GND",
+      "net": "GND"
+    },
+    {
+      "reference": "U2",
+      "pin": "VDD",
+      "net": "V3V3"
+    }
+  ],
+  "baseline_inventory_sha256": "11ef482d4c06345cae12c9c35e23a3354ea2837cdb647a651343a2d0829db6fd",
+  "baseline_package": {
+    "name": "v1.1-as-built-owner-confirmed",
+    "manifest": {
+      "Diesel1-v1.1-as-built.kicad_sch": "7de2961b283a75962854485aaa309fa92d94529b4eff5b4d3787df5c66d96109",
+      "Diesel1-v1.1-as-built.pdf": "8efd1d26bc82c995356a639464c762e7beb256fd5a6f800e9039823ad991fa8a",
+      "Diesel1-v1.1-as-built.svg": "f7bd915b89f6c556d7815f038c97ee7db7d67c044dd8aa4f0c8c959d17055be7",
+      "VERIFICATION.md": "654a4a0137b426ee3313ee7286d3f3f9666c67d8e1cb8697f253e01273e2b543",
+      "circuit-definition.json": "5e1250a906034e276bd6cdd91b9510534327a17acaedf4cbecc68a9f6ba57101",
+      "component-inventory.csv": "11ef482d4c06345cae12c9c35e23a3354ea2837cdb647a651343a2d0829db6fd",
+      "connectivity-check.json": "7f908c94ade26c96e7e97310f05fb959a882ec0d34c79108077bd6e7c315aaab",
+      "docs/hardware.md": "60c6cd4d727c784acde874d1012b8848f28c0dd3f06bfad1f0f69c6220cf9656",
+      "generate.py": "913e0a87e500d9225df2cd70e3b83d3cd2c21d814693c99c2f7083f5bb0d2433"
+    }
+  },
+  "original_native_review": {
+    "date": "2026-12-04",
+    "provenance": "Sponsor-reported Windows KiCad open and ERC; PM reviewed the ERC report.",
+    "opened_successfully": true,
+    "saved_or_modified_by_sponsor": false,
+    "older_format_notice": true,
+    "findings": {
+      "power_pin_not_driven": 1,
+      "lib_symbol_issues": 15,
+      "endpoint_off_grid": 50
+    },
+    "error_target": "U1 GND power-input pin",
+    "original_erc_total_findings": 66
+  },
+  "paper": "A2",
+  "library_name": "Diesel1",
+  "connection_grid_mm": 1.27,
+  "geometry_transform": {
+    "kind": "uniform_scale",
+    "factor": 1.27,
+    "origin_mm": [
+      0,
+      0
+    ],
+    "note": "All original electrical coordinates were integral millimetres; exact multiplication maps them to 1.27 mm grid indices without independent snapping.",
+    "source_drawing_mm": [
+      420,
+      297
+    ]
+  },
+  "drawing_extent_mm": [
+    533.4,
+    377.19
+  ],
+  "annotations": [
+    {
+      "ref": "#FLG01",
+      "value": "PWR_FLAG",
+      "lib": "PWR_FLAG",
+      "x": 257.81,
+      "y": 123.19,
+      "field": [
+        234.95,
+        115.57
+      ],
+      "pins": {
+        "1": "GND"
+      },
+      "physical": false,
+      "status": "Schematic annotation declaring externally supplied GND; not a fitted component."
+    }
+  ],
+  "native_validation": {
+    "performed": true,
+    "passed": true,
+    "performed_by": "Sponsor",
+    "platform": "Windows",
+    "tool": "KiCad native ERC",
+    "date": "2026-12-04",
+    "errors": 0,
+    "warnings": 0,
+    "source": "Sponsor result reported by PM in the approved acceptance request",
+    "tested_artifact": "diesel1-v1.1-hardware-kicad-corrected.zip",
+    "tested_archive_sha256": "634e77a2b31af2c5cdc8ff4ffd5c83f929a3a99efbab702efe9a411d74f99da7",
+    "scope": "Successfully tested candidate; accepted package changes only validation status, associated documentation and regenerated hashes",
+    "oc_ran_native_erc": false,
+    "kicad_version": "Not supplied",
+    "raw_report_included": false
+  },
+  "pm_verification": {
+    "performed_by": "PM",
+    "source": "PM acceptance report supplied with this assignment",
+    "tested_artifact": "diesel1-v1.1-hardware-kicad-corrected.zip",
+    "checks": [
+      "ZIP integrity",
+      "archive SHA-256",
+      "all 13 manifest checksums",
+      "portable library configuration",
+      "PDF rendering"
+    ],
+    "result": "PASS",
+    "scope": "Tested candidate; not a claim of independent rendering of accepted status-only exports"
   }
 }

@@ -1,11 +1,11 @@
 {
   "status": "PASS",
-  "component_count": 15,
+  "physical_component_count": 15,
+  "physical_pin_connection_count": 39,
   "pin_connection_count": 39,
-  "serialized_kicad_connectivity_checked": true,
-  "gate_source_drain_mapping_checked": true,
-  "sensor_vdd_connected_to_3v3": true,
-  "supply_rails_separate": true,
+  "physical_inventory_byte_identical": true,
+  "physical_contract_and_pin_types_unchanged": true,
+  "original_vs_corrected_physical_connections": "IDENTICAL",
   "component_values_checked": {
     "R1": "1 kOhm",
     "R2": "100 Ohm",
@@ -19,11 +19,69 @@
     "Q1": "2N7000 / TO-92",
     "Q2": "2N7000 / TO-92"
   },
-  "sensor_wire_colors_checked": true,
+  "gate_source_drain_mapping_checked": true,
+  "sensor_wiring_and_supply_checked": true,
+  "supply_rails_separate": true,
   "named_net_short_check": "PASS",
-  "native_kicad_validation": false,
-  "erc_performed": false,
-  "limitation": "Independent S-expression/geometry/net-label checker, NOT KiCad parser or ERC.",
+  "connection_grid_mm": 1.27,
+  "electrical_grid_points_checked": 202,
+  "off_grid_points": 0,
+  "embedded_external_library_definitions_equal": true,
+  "library_symbol_count": 9,
+  "portable_library_uri": "${KIPRJMOD}/Diesel1.kicad_sym",
+  "portable_resolution_simulations": 2,
+  "nonphysical_annotations": [
+    {
+      "reference": "#FLG01",
+      "symbol": "Diesel1:PWR_FLAG",
+      "net": "GND",
+      "in_bom": false
+    }
+  ],
+  "pwr_flag_not_in_physical_inventory": true,
+  "erc_suppression_or_severity_changes": false,
+  "svg_native_pin_positions_and_nets_equal": true,
+  "native_kicad_validation": true,
+  "erc_performed": true,
+  "native_erc_passed": true,
+  "native_status": "SPONSOR Windows KiCad ERC PASS: 0 errors, 0 warnings; 2026-12-04",
+  "native_validation": {
+    "performed": true,
+    "passed": true,
+    "performed_by": "Sponsor",
+    "platform": "Windows",
+    "tool": "KiCad native ERC",
+    "date": "2026-12-04",
+    "errors": 0,
+    "warnings": 0,
+    "source": "Sponsor result reported by PM in the approved acceptance request",
+    "tested_artifact": "diesel1-v1.1-hardware-kicad-corrected.zip",
+    "tested_archive_sha256": "634e77a2b31af2c5cdc8ff4ffd5c83f929a3a99efbab702efe9a411d74f99da7",
+    "scope": "Successfully tested candidate; accepted package changes only validation status, associated documentation and regenerated hashes",
+    "oc_ran_native_erc": false,
+    "kicad_version": "Not supplied",
+    "raw_report_included": false
+  },
+  "static_verification": {
+    "performed_by": "OC",
+    "method": "Offline custom structural, geometry and connectivity checks; not native ERC"
+  },
+  "pm_verification": {
+    "performed_by": "PM",
+    "source": "PM acceptance report supplied with this assignment",
+    "tested_artifact": "diesel1-v1.1-hardware-kicad-corrected.zip",
+    "checks": [
+      "ZIP integrity",
+      "archive SHA-256",
+      "all 13 manifest checksums",
+      "portable library configuration",
+      "PDF rendering"
+    ],
+    "result": "PASS",
+    "scope": "Tested candidate; not a claim of independent rendering of accepted status-only exports"
+  },
+  "model_sha256": "3c9a8e7b7897fec4fa1fe1ebcffa03dce0a1ac38ac013e85ce6cd74a0781b340",
+  "limitation": "Custom offline structural/geometry/connectivity checks, not native parsing or ERC.",
   "connections": [
     {
       "reference": "C1",
@@ -220,6 +278,5 @@
       "pin": "VDD",
       "net": "V3V3"
     }
-  ],
-  "model_sha256": "d127e55f53fea11a2676dd45201efb3de1eec12d38d76e35eb23190b2ed018b4"
+  ]
 }

@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "Diesel1")(type "KiCad")(uri "${KIPRJMOD}/Diesel1.kicad_sym")(options "")(descr "Project-local Diesel1 as-built symbols"))
+)
