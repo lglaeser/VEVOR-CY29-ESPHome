@@ -1,5 +1,3 @@
-# VEVOR-CY29-ESPHome
-Reverse-engineered VEVOR CY-29 diesel heater protocol, ESPHome interface and Home Assistant integration for reliable automated heating.
 # Diesel1 — VEVOR CY-29 ESPHome Integration
 
 ## Introduction
@@ -55,7 +53,7 @@ VEVOR manufactures and distributes diesel heaters using several different commun
 - Glow plug activity
 - Communication health
 - Command eligibility and diagnostic information
-- Independent DS18B20 ambient temperature monitoring
+- Independent DS18B20 ambient temperature monitoring (v1.1 development only; not included in the v1.0 firmware release)
 
 ### User Interface
 
@@ -89,7 +87,7 @@ Representative heater status words include:
 
 The middle two hexadecimal digits contain information associated with individual heater components and operating phases. Preliminary bit-level decoding has enabled replication of the factory controller's component activity icons within Home Assistant.
 
-Detailed protocol documentation, including confirmed observations and provisional interpretations, will be provided separately.
+Detailed protocol documentation, including confirmed observations and provisional interpretations, is available in [Protocol documentation](docs/protocol.md).
 
 ## Hardware Interface
 
@@ -97,7 +95,7 @@ The hardware interface uses an ESP32 and a discrete transistor-based circuit to 
 
 The ESP32 is powered from the heater's existing 5V supply, allowing the interface to operate from the same battery-backed power source as the heater.
 
-The production implementation uses the following GPIO assignments:
+The hardware uses the following GPIO assignments. GPIO18 is used only by the v1.1 development firmware:
 
 | GPIO | Function |
 | --- | --- |
@@ -105,7 +103,7 @@ The production implementation uses the following GPIO assignments:
 | GPIO17 | Heater communication transmit |
 | GPIO18 | DS18B20 temperature sensor |
 
-Detailed schematics, component information and construction photographs will be provided in the hardware documentation.
+See the [hardware documentation](docs/hardware.md) and [accepted schematic (PDF)](hardware/Diesel1-v1.1-as-built.pdf). The as-built schematic includes the v1.1 temperature sensor circuit; the published v1.0 firmware does not. Native KiCad ERC was completed on December 4, 2026, with zero errors and zero warnings.
 
 ## Reliability and Safety
 
@@ -131,6 +129,7 @@ The system has demonstrated:
 - Successful remote heater operation
 - Automatic temperature-triggered startup
 - Automatic temperature-triggered shutdown
+- Automatic heating-level reduction (DOWN); automatic UP remains pending operational validation
 - Automatic restoration of manual controls following startup and cooldown
 - Recovery following ESP32 power interruptions
 - Successful over-the-air firmware updates
@@ -166,10 +165,21 @@ Development began in 2026.
 
 ### Outstanding Research
 
-- Heater fault and error code decoding
+- Further heater fault and error code decoding (E-04, fuel pump disconnected, confirmed as `0x3003`; other mappings remain provisional)
 - Early fault notifications
 - Additional protocol command identification
 - Compatibility with related heater controllers
+
+## Documentation and Source
+
+- [Communication protocol](docs/protocol.md)
+- [Hardware documentation](docs/hardware.md)
+- [Development history](docs/development.md)
+- [Testing and validation](docs/testing.md)
+- [ESPHome firmware and setup](esphome/README.md)
+- [Home Assistant configuration](home-assistant/README.md)
+- [Hardware package and KiCad files](hardware/README.md)
+- [Publication review](PUBLICATION-REVIEW.md)
 
 ## Development Approach
 
@@ -185,7 +195,7 @@ Modifying or interfacing with combustion heating equipment involves electrical, 
 
 The project should not be considered a substitute for the heater's native safety mechanisms or independent backup protection.
 
-## ## License and Attribution
+## License and Attribution
 
 Original Diesel1 project material is released under the [MIT License](LICENSE).
 
