@@ -1,0 +1,41 @@
+# One automation mapping; replace example references before installation.
+id: "example_diesel1_power"
+alias: "Diesel1 greenhouse heater power"
+description: "START the Diesel1 heater when the greenhouse temperature crosses downward through 36 F, requiring START Eligible (heater at standby). STOP it when the temperature crosses upward through 41 F, requiring STOP Eligible (heater running)."
+triggers:
+  - below: 36
+    entity_id: sensor.example_temperature_f
+    id: "power_start"
+    trigger: numeric_state
+  - above: 41
+    entity_id: sensor.example_temperature_f
+    id: "power_stop"
+    trigger: numeric_state
+actions:
+  - choose:
+      - conditions:
+          - condition: trigger
+            id: "power_start"
+          - condition: state
+            entity_id: binary_sensor.diesel1_start_eligible
+            state:
+              - "on"
+        sequence:
+          - action: button.press
+            metadata: {}
+            target:
+              entity_id: button.diesel1_power
+            data: {}
+      - conditions:
+          - condition: trigger
+            id: "power_stop"
+          - condition: state
+            entity_id: binary_sensor.diesel1_stop_eligible
+            state: "on"
+        sequence:
+          - action: button.press
+            metadata: {}
+            target:
+              entity_id: button.diesel1_power
+            data: {}
+mode: single

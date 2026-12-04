@@ -1,0 +1,46 @@
+# One automation mapping; replace example references before installation.
+id: "example_diesel1_heating_level"
+alias: "Diesel1 greenhouse heating level"
+description: "Raise the heating level when the greenhouse temperature crosses downward through 35 F, requiring UP Eligible. Lower it when the temperature crosses upward through 38 F, requiring DOWN Eligible. One shared 10-minute minimum interval between level adjustments is enforced with mode single and a trailing delay in each branch."
+triggers:
+  - below: 35
+    entity_id: sensor.example_temperature_f
+    id: "level_up"
+    trigger: numeric_state
+  - above: 38
+    entity_id:
+      - sensor.example_temperature_f
+    id: "level_down"
+    trigger: numeric_state
+actions:
+  - choose:
+      - conditions:
+          - condition: trigger
+            id: "level_up"
+          - condition: state
+            entity_id: binary_sensor.diesel1_up_eligible
+            state: "on"
+        sequence:
+          - action: button.press
+            metadata: {}
+            target:
+              entity_id: button.diesel1_up
+            data: {}
+          - delay:
+              minutes: 10
+      - conditions:
+          - condition: trigger
+            id: "level_down"
+          - condition: state
+            entity_id: binary_sensor.diesel1_down_eligible
+            state:
+              - "on"
+        sequence:
+          - action: button.press
+            metadata: {}
+            target:
+              entity_id: button.diesel1_down
+            data: {}
+          - delay:
+              minutes: 10
+mode: single

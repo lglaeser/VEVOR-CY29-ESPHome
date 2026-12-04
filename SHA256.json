@@ -1,0 +1,14 @@
+{
+  "PUBLICATION-REVIEW.md": "7ab6f1af6be9f86c0cb7e9fff1a652bb639f0369b55e89e0d176dd5fdf42e50d",
+  "esphome/README.md": "7f05e409f19e1be1744e596e6f76a1c2bcda7368ef0d756ffa0e592f3f62fd57",
+  "esphome/diesel1.yaml": "6978504f7fbe8260e929b0cab3f5ab6517d1ab0c0893eaa783d1d4dbab47df1e",
+  "esphome/diesel1_prod_adapter.h": "4ad81c1f235ddec65b42a5729c27c5679d9559bd80af94a6b38fdf09c058adf3",
+  "esphome/diesel1_prod_core.h": "470c7bd4961a69c2eeeb79eda043b09be3c25a6d75c1089cc0e046d054d6f9e4",
+  "esphome/diesel1_prod_guard.h": "616f035a553ba23362f3a4308ec566d53ddf90b453eda7c6e04a1a3d679dab82",
+  "esphome/diesel1_prod_runtime.h": "a8399ddd3e9c9065982661facd5a7788161ccb82d24b8b8c9ed5640fdd339643",
+  "esphome/secrets.example.yaml": "4ac0cbbb1921b4b2b78982dbdac62f4aa4615262a50f5d46d026512f97904f59",
+  "home-assistant/README.md": "20e7309c1829adcbbeb6a39044a007fb711b527488941a7b7ef4e8713f3fb552",
+  "home-assistant/automations/diesel1_heating_level.yaml": "ef797650ee2cbd9e207e29ba577a1843d8eb03201fd004df6ea39fbd284f7737",
+  "home-assistant/automations/diesel1_power.yaml": "4dbb873e6795dc5b60e416ccc5cdf78a08975f67e3a63b23e50aec9f218bc6e1",
+  "home-assistant/dashboard/diesel1-card.yaml": "80cb2019d6588a9a29b66a5e29278fc7cf5fb894ab68cca0b12b5770ff7e4540"
+}

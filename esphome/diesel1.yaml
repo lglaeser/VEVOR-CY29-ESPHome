@@ -1,0 +1,369 @@
+substitutions:
+  id_name: diesel1
+  friendly_name: "Diesel1"
+
+esphome:
+  name: diesel1
+  build_path: build/diesel1-production
+  name_add_mac_suffix: false
+  friendly_name: ${friendly_name}
+  project:
+    name: "diesel1.gpio17-production"
+    version: "reliability-2"
+  includes:
+    - diesel1_prod_core.h
+    - diesel1_prod_adapter.h
+    - diesel1_prod_runtime.h
+    - diesel1_prod_guard.h
+  on_boot:
+    - priority: 700
+      then:
+        - output.turn_off: heater_tx_idle
+        - lambda: |
+            diesel1_prod::guard().early_initialize();
+    - priority: -110
+      then:
+        - lambda: |
+            #if !CONFIG_MCPWM_ISR_CACHE_SAFE || !CONFIG_MCPWM_OBJ_CACHE_SAFE || !CONFIG_ESP_TIMER_IN_IRAM || !CONFIG_FREERTOS_IN_IRAM
+            #error "Baseline cache-safe prerequisites missing"
+            #endif
+            #if CONFIG_GPIO_CTRL_FUNC_IN_IRAM || CONFIG_SPIRAM
+            #error "Unapproved GPIO IRAM or external RAM configuration"
+            #endif
+            diesel1_prod::guard().begin(diesel1_prod::runtime());
+  on_loop:
+    then:
+      - lambda: |
+          diesel1_prod::guard().loop(diesel1_prod::runtime());
+
+esp32:
+  board: esp32dev
+  framework:
+    type: arduino
+    sdkconfig_options:
+      CONFIG_MCPWM_ISR_CACHE_SAFE: "y"
+
+logger:
+  level: INFO
+  baud_rate: 115200
+  on_message:
+    level: WARN
+    then:
+      - lambda: |
+          diesel1_prod::guard().warning(diesel1_prod::runtime(), tag);
+
+# API session/IDs suppress replay only; never required for recovery or buttons.
+# Each accepted command has at most one transmission attempt.
+api:
+  reboot_timeout: 0s
+  encryption:
+    key: !secret api_key
+  actions:
+    - action: production_start
+      variables:
+        session: string
+        request_id: int
+      supports_response: only
+      then:
+        - api.respond:
+            data: !lambda |
+              root["accepted"] = diesel1_prod::runtime().request(diesel1_prod::Command::Start, session.c_str(), request_id);
+              diesel1_prod::runtime().report(root);
+    - action: production_stop
+      variables:
+        session: string
+        request_id: int
+      supports_response: only
+      then:
+        - api.respond:
+            data: !lambda |
+              root["accepted"] = diesel1_prod::runtime().request(diesel1_prod::Command::Stop, session.c_str(), request_id);
+              diesel1_prod::runtime().report(root);
+    - action: production_up
+      variables:
+        session: string
+        request_id: int
+      supports_response: only
+      then:
+        - api.respond:
+            data: !lambda |
+              root["accepted"] = diesel1_prod::runtime().request(diesel1_prod::Command::Up, session.c_str(), request_id);
+              diesel1_prod::runtime().report(root);
+    - action: production_down
+      variables:
+        session: string
+        request_id: int
+      supports_response: only
+      then:
+        - api.respond:
+            data: !lambda |
+              root["accepted"] = diesel1_prod::runtime().request(diesel1_prod::Command::Down, session.c_str(), request_id);
+              diesel1_prod::runtime().report(root);
+    - action: production_results
+      supports_response: only
+      then:
+        - api.respond:
+            data: !lambda |
+              diesel1_prod::runtime().report(root);
+              root["guard_ready"] = diesel1_prod::guard().ready();
+              root["guard_fault"] = static_cast<int>(diesel1_prod::guard().fault());
+              root["guard_last_fault"] = static_cast<int>(diesel1_prod::guard().last_fault());
+    - action: production_reconcile
+      variables:
+        session: string
+        transaction_id: int
+        expected_status: int
+      supports_response: only
+      then:
+        - api.respond:
+            data: !lambda |
+              root["queued"] = diesel1_prod::runtime().request_reconcile(session.c_str(), transaction_id, expected_status);
+              root["note"] = "Compatibility only: recovery is automatic. No reconciliation or transmission is performed.";
+
+# Primary manual controls. Each delivered press is a new explicit request.
+# No button request is queued or retried automatically.
+button:
+  - platform: template
+    name: "POWER"
+    on_press:
+      - lambda: |
+          diesel1_prod::runtime().manual(diesel1_prod::Manual::Power);
+  - platform: template
+    name: "UP"
+    on_press:
+      - lambda: |
+          diesel1_prod::runtime().manual(diesel1_prod::Manual::Up);
+  - platform: template
+    name: "DOWN"
+    on_press:
+      - lambda: |
+          diesel1_prod::runtime().manual(diesel1_prod::Manual::Down);
+
+ota:
+  - platform: esphome
+    password: !secret ota_password
+
+wifi:
+  reboot_timeout: 0s
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  ap:
+    ssid: !secret fallback_ap_ssid
+    password: !secret fallback_ap_password
+
+captive_portal:
+
+web_server:
+  local: true
+  port: 80
+
+output:
+  - platform: gpio
+    id: heater_tx_idle
+    pin:
+      number: GPIO17
+      inverted: false
+
+globals:
+  - id: controller_seen
+    type: bool
+    restore_value: false
+    initial_value: "false"
+  - id: heater_seen
+    type: bool
+    restore_value: false
+    initial_value: "false"
+  - id: last_controller_ms
+    type: uint32_t
+    restore_value: false
+    initial_value: "0"
+  - id: last_heater_ms
+    type: uint32_t
+    restore_value: false
+    initial_value: "0"
+  - id: last_controller_code
+    type: uint8_t
+    restore_value: false
+    initial_value: "0"
+  - id: last_heater_code
+    type: uint16_t
+    restore_value: false
+    initial_value: "0"
+  - id: standby_repeats
+    type: uint8_t
+    restore_value: false
+    initial_value: "0"
+
+text_sensor:
+  - platform: template
+    name: "Raw Controller Code"
+    id: raw_controller_code
+    entity_category: diagnostic
+    update_interval: 1s
+    lambda: |
+      if (!id(controller_seen) || static_cast<uint32_t>(millis() - id(last_controller_ms)) >= 15000) return {"Unknown"};
+      return {str_sprintf("0x%02X", static_cast<unsigned>(id(last_controller_code)))};
+  - platform: template
+    name: "Raw Heater Status"
+    id: raw_heater_status
+    entity_category: diagnostic
+    update_interval: 1s
+    lambda: |
+      if (!id(heater_seen) || static_cast<uint32_t>(millis() - id(last_heater_ms)) >= 15000) return {"Unknown"};
+      return {str_sprintf("0x%04X", static_cast<unsigned>(id(last_heater_code)))};
+  - platform: template
+    name: "Observed Heater State"
+    id: observed_heater_state
+    update_interval: 1s
+    lambda: |
+      if (!id(heater_seen) || static_cast<uint32_t>(millis() - id(last_heater_ms)) >= 15000) return {"Unknown"};
+      if (diesel1_prod::standby(id(last_heater_code)) && id(standby_repeats) >= 3) return {"Standby - provisional supply range"};
+      if (diesel1_prod::running(id(last_heater_code))) return {str_sprintf("Running - level %u", unsigned(id(last_heater_code) - 0x2C40 + 1))};
+      if (diesel1_prod::cooldown(id(last_heater_code))) return {"Shutdown/cooldown - observed pattern (OFF)"};
+      return {str_sprintf("Unknown (0x%04X)", static_cast<unsigned>(id(last_heater_code)))};
+  - platform: template
+    name: "Command State"
+    entity_category: diagnostic
+    update_interval: 1s
+    lambda: |
+      return {diesel1_prod::runtime().control_status()};
+  - platform: template
+    name: "Command Result"
+    entity_category: diagnostic
+    update_interval: 1s
+    lambda: |
+      return {diesel1_prod::runtime().diagnostic_result()};
+  - platform: template
+    name: "Reconciliation Session (current boot)"
+    entity_category: diagnostic
+    update_interval: 1s
+    lambda: |
+      return {std::string(diesel1_prod::runtime().session())};
+  - platform: template
+    name: "Pending Transaction ID (0 = none pending)"
+    entity_category: diagnostic
+    update_interval: 1s
+    lambda: |
+      if (!diesel1_prod::runtime().result().reconciliation_required) return {"0"};
+      return {str_sprintf("%u", unsigned(diesel1_prod::runtime().result().id))};
+  - platform: template
+    name: "Expected Reconciliation Status (decimal)"
+    entity_category: diagnostic
+    update_interval: 1s
+    lambda: |
+      return {str_sprintf("%u", unsigned(diesel1_prod::runtime().control().observed_status()))};
+
+binary_sensor:
+  - platform: template
+    name: "Valid Heater Messages Present"
+    id: valid_heater_messages
+    device_class: connectivity
+    entity_category: diagnostic
+    lambda: |
+      return diesel1_prod::runtime().control().fresh();
+  - platform: template
+    name: "START Eligible"
+    lambda: |
+      return diesel1_prod::runtime().can_request(diesel1_prod::Command::Start);
+  - platform: template
+    name: "STOP Eligible"
+    lambda: |
+      return diesel1_prod::runtime().can_request(diesel1_prod::Command::Stop);
+  - platform: template
+    name: "UP Eligible"
+    lambda: |
+      return diesel1_prod::runtime().can_request(diesel1_prod::Command::Up);
+  - platform: template
+    name: "DOWN Eligible"
+    lambda: |
+      return diesel1_prod::runtime().can_request(diesel1_prod::Command::Down);
+  - platform: template
+    name: "Command Reconciliation Required"
+    entity_category: diagnostic
+    lambda: |
+      return diesel1_prod::runtime().result().reconciliation_required;
+  - platform: template
+    name: "Shutdown Recognized"
+    entity_category: diagnostic
+    lambda: |
+      return diesel1_prod::runtime().result().shutdown_recognized;
+  - platform: template
+    name: "Standby Confirmed"
+    entity_category: diagnostic
+    lambda: |
+      return diesel1_prod::runtime().result().standby_confirmed;
+
+sensor:
+  - platform: template
+    name: "Heater Status Age"
+    id: heater_status_age
+    unit_of_measurement: "s"
+    accuracy_decimals: 1
+    entity_category: diagnostic
+    update_interval: 1s
+    lambda: |
+      if (!id(heater_seen)) return NAN;
+      return static_cast<uint32_t>(millis() - id(last_heater_ms)) / 1000.0f;
+
+remote_receiver:
+  id: heater_pulse_receiver
+  pin:
+    number: GPIO16
+    inverted: false
+    mode:
+      input: true
+      pullup: false
+      pulldown: false
+  clock_resolution: 500000
+  rmt_symbols: 384
+  receive_symbols: 384
+  buffer_size: 8192
+  filter: 20us
+  idle: 40ms
+  on_raw:
+    then:
+      - lambda: |
+          diesel1_prod::runtime().raw(x);
+          // Existing passive decoder retained independently of command admission.
+          if (x.empty() || x.size() >= 1024) return;
+          const uint32_t now = millis();
+          auto is_start = [](int duration) { return duration >= 28000 && duration <= 32000; };
+          for (size_t start = 0; start < x.size(); start++) {
+            if (!is_start(x[start])) continue;
+            size_t next = start + 1;
+            while (next < x.size() && !is_start(x[next])) next++;
+            if (next <= start + 2) continue;
+            const size_t end = next - 1;
+            if (next < x.size()) {
+              if (x[end] > -800 || x[end] < -3000) continue;
+            } else if (x[end] > -40000) continue;
+            const size_t count = end - start - 1;
+            if (count != 16 && count != 32) continue;
+            uint16_t value = 0;
+            bool valid = true;
+            for (size_t p = start + 1; p < end; p += 2) {
+              const int low = -x[p];
+              const int high = x[p + 1];
+              const bool one = low >=6500 && low<=9500 && high>=3000 && high<=5200;
+              const bool zero = low>=3000 && low<=5200 && high>=6500 && high<=9500;
+              if ((!one && !zero) || low + high < 10500 || low + high > 13500) { valid = false; break; }
+              value = static_cast<uint16_t>((value << 1) | (one ? 1 : 0));
+            }
+            if (!valid) continue;
+            if (count == 16) {
+              const bool changed = !id(controller_seen) || id(last_controller_code) != value;
+              id(last_controller_code) = static_cast<uint8_t>(value);
+              id(last_controller_ms) = now;
+              id(controller_seen) = true;
+              if (changed) ESP_LOGI("diesel_decode", "Controller RX 0x%02X", static_cast<unsigned>(value));
+            } else {
+              const bool stale = !id(heater_seen) || static_cast<uint32_t>(now - id(last_heater_ms)) >= 15000;
+              const bool changed = stale || id(last_heater_code) != value;
+              if (stale || !diesel1_prod::standby(value)) id(standby_repeats) = 0;
+              if (diesel1_prod::standby(value) && id(standby_repeats) < 3) id(standby_repeats)++;
+              id(last_heater_code) = value;
+              id(last_heater_ms) = now;
+              id(heater_seen) = true;
+              if (changed) ESP_LOGI("diesel_decode", "Heater RX 0x%04X", static_cast<unsigned>(value));
+            }
+          }
