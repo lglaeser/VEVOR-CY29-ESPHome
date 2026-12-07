@@ -1,6 +1,8 @@
 # Diesel1 — VEVOR CY-29 ESPHome Integration
 
-![CY-29 Controller in Standby]<img src="images/cy29-standby.jpg" width="350">
+<img src="images/cy29-standby.jpg" width="350">
+
+<b>*CY-29 Controller in Standby*</b>
 
 ## Introduction
 
