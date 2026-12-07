@@ -97,6 +97,12 @@ Detailed protocol documentation, including confirmed observations and provisiona
 
 ## Hardware Interface
 
+<p align="center">
+  <img src="images/diesel1-hardware.jpg" width="450">
+  <br>
+  <strong>Diesel1 – Operational As-Built Prototype</strong>
+</p>
+
 The hardware interface uses an ESP32 and a discrete transistor-based circuit to receive and transmit signals on the heater communication bus.
 
 The ESP32 is powered from the heater's existing 5V supply, allowing the interface to operate from the same battery-backed power source as the heater.
