@@ -1,5 +1,7 @@
 # Diesel1 — VEVOR CY-29 ESPHome Integration
 
+![CY-29 Controller in Standby](images/cy29-standby.webp)
+
 ## Introduction
 
 Diesel1 is an independent, reverse-engineered ESPHome integration for a VEVOR 8kW diesel air heater equipped with a CY-29 digital controller.
