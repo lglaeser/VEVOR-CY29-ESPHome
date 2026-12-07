@@ -1,10 +1,37 @@
 # Diesel1 — VEVOR CY-29 ESPHome Integration
 
-<p align="center">
-  <img src="images/cy29-standby.jpg" width="350">
-  <br>
-  <strong>CY-29 Controller in Standby</strong>
-</p>
+<table align="center">
+  <tr>
+    <th>Original CY-29 Controller</th>
+    <th>Diesel1 Home Assistant Card</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="images/cy29-standby.jpg" width="350">
+    </td>
+    <td align="center">
+      <img src="images/diesel1-standby.png" width="350">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <strong>Standby Mode</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="images/cy29-running.jpg" width="350">
+    </td>
+    <td align="center">
+      <img src="images/diesel1-running.png" width="350">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <strong>Operating at Heating Level 2</strong>
+    </td>
+  </tr>
+</table>
 
 ## Introduction
 
