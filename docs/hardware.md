@@ -1,5 +1,25 @@
 # Diesel1 v1.1 as-built hardware
 
+## As-Built Hardware Photographs
+
+<p align="center">
+  <img src="../images/diesel1-hardware.jpg" width="500">
+  <br>
+  <strong>Complete Assembly with ESP32 Installed</strong>
+</p>
+
+<p align="center">
+  <img src="../images/diesel1-hardware-top.jpg" width="500">
+  <br>
+  <strong>Protoboard – Component Side</strong>
+</p>
+
+<p align="center">
+  <img src="../images/diesel1-hardware-bottom.jpg" width="500">
+  <br>
+  <strong>Protoboard – Solder Side</strong>
+</p>
+
 **As-Built — Owner Confirmed Circuit; Sponsor Native ERC Passed 2026-12-04.**
 
 ## Development board and power
